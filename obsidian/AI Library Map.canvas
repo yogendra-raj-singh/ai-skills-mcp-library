@@ -1,0 +1,838 @@
+{
+ "nodes": [
+  {
+   "id": "0000000000000001",
+   "type": "text",
+   "text": "# 🧠 AI Skills & MCP Library\n\nOne canvas for everything imported:\n\n- **520 agent skills** across 26 categories\n- **480 MCP servers** across 24 categories\n- **30 curated video & motion notes**\n\nDouble-click any card to open its note.",
+   "x": 950,
+   "y": -260,
+   "width": 800,
+   "height": 170,
+   "color": "6"
+  },
+  {
+   "id": "0000000000000002",
+   "type": "file",
+   "file": "skill for ai/Skill Library/00 - MASTER INDEX.md",
+   "x": 0,
+   "y": 120,
+   "width": 300,
+   "height": 100,
+   "color": "4"
+  },
+  {
+   "id": "0000000000000004",
+   "type": "group",
+   "label": "📚 Skill Library — 26 categories × 20 skills",
+   "x": 0,
+   "y": 60,
+   "width": 1710,
+   "height": 1080,
+   "color": "4"
+  },
+  {
+   "id": "0000000000000005",
+   "type": "file",
+   "file": "skill for ai/Skill Library/AI, ML & LLM Engineering/00 - AI, ML & LLM Engineering Index.md",
+   "x": 40,
+   "y": 190,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000006",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Agent Frameworks & Orchestration/00 - Agent Frameworks & Orchestration Index.md",
+   "x": 370,
+   "y": 190,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000007",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Audio, Voice & Music/00 - Audio, Voice & Music Index.md",
+   "x": 700,
+   "y": 190,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000008",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Backend & APIs/00 - Backend & APIs Index.md",
+   "x": 1030,
+   "y": 190,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000009",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Browser Automation & Playwright/00 - Browser Automation & Playwright Index.md",
+   "x": 1360,
+   "y": 190,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000000a",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Business, Finance & Spreadsheets/00 - Business, Finance & Spreadsheets Index.md",
+   "x": 40,
+   "y": 340,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000000b",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Data Engineering & Pipelines/00 - Data Engineering & Pipelines Index.md",
+   "x": 370,
+   "y": 340,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000000c",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Data Science & Analytics/00 - Data Science & Analytics Index.md",
+   "x": 700,
+   "y": 340,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000000d",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Databases & SQL/00 - Databases & SQL Index.md",
+   "x": 1030,
+   "y": 340,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000000e",
+   "type": "file",
+   "file": "skill for ai/Skill Library/DevOps, Cloud & Infrastructure/00 - DevOps, Cloud & Infrastructure Index.md",
+   "x": 1360,
+   "y": 340,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000000f",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Documents, PDF & Office/00 - Documents, PDF & Office Index.md",
+   "x": 40,
+   "y": 490,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000010",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Game Development & 3D/00 - Game Development & 3D Index.md",
+   "x": 370,
+   "y": 490,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000011",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Image Generation & Visual Design/00 - Image Generation & Visual Design Index.md",
+   "x": 700,
+   "y": 490,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000012",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Knowledge Management & Obsidian/00 - Knowledge Management & Obsidian Index.md",
+   "x": 1030,
+   "y": 490,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000013",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Marketing, SEO & Growth/00 - Marketing, SEO & Growth Index.md",
+   "x": 1360,
+   "y": 490,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000014",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Mobile Development/00 - Mobile Development Index.md",
+   "x": 40,
+   "y": 640,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000015",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Presentations & Diagrams/00 - Presentations & Diagrams Index.md",
+   "x": 370,
+   "y": 640,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000016",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Productivity & Automation/00 - Productivity & Automation Index.md",
+   "x": 700,
+   "y": 640,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000017",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Prompt Engineering & Evals/00 - Prompt Engineering & Evals Index.md",
+   "x": 1030,
+   "y": 640,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000018",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Research & Web Scraping/00 - Research & Web Scraping Index.md",
+   "x": 1360,
+   "y": 640,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000019",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Security & AppSec/00 - Security & AppSec Index.md",
+   "x": 40,
+   "y": 790,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000001a",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Software Engineering & Coding/00 - Software Engineering & Coding Index.md",
+   "x": 370,
+   "y": 790,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000001b",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Testing & QA/00 - Testing & QA Index.md",
+   "x": 700,
+   "y": 790,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000001c",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Video Editing & Motion Design/00 - Video Editing & Motion Design Index.md",
+   "x": 1030,
+   "y": 790,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000001d",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Web Frontend & UI Design/00 - Web Frontend & UI Design Index.md",
+   "x": 1360,
+   "y": 790,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000001e",
+   "type": "file",
+   "file": "skill for ai/Skill Library/Writing, Content & Copywriting/00 - Writing, Content & Copywriting Index.md",
+   "x": 40,
+   "y": 940,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000001f",
+   "type": "file",
+   "file": "skill for ai/MCP Library/00 - MCP LIBRARY MASTER INDEX.md",
+   "x": 0,
+   "y": 1220,
+   "width": 300,
+   "height": 100,
+   "color": "5"
+  },
+  {
+   "id": "0000000000000021",
+   "type": "group",
+   "label": "🔌 MCP Library — 24 categories × 20 servers",
+   "x": 0,
+   "y": 1180,
+   "width": 1710,
+   "height": 930,
+   "color": "5"
+  },
+  {
+   "id": "0000000000000022",
+   "type": "file",
+   "file": "skill for ai/MCP Library/AI & LLM Tools/00 - AI & LLM Tools Index.md",
+   "x": 40,
+   "y": 1310,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000023",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Cloud & DevOps/00 - Cloud & DevOps Index.md",
+   "x": 370,
+   "y": 1310,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000024",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Communication & Translation/00 - Communication & Translation Index.md",
+   "x": 700,
+   "y": 1310,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000025",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Databases & Storage/00 - Databases & Storage Index.md",
+   "x": 1030,
+   "y": 1310,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000026",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Developer Tools & Git/00 - Developer Tools & Git Index.md",
+   "x": 1360,
+   "y": 1310,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000027",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Education & Reference/00 - Education & Reference Index.md",
+   "x": 40,
+   "y": 1460,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000028",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Email & Calendar/00 - Email & Calendar Index.md",
+   "x": 370,
+   "y": 1460,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000029",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Files & Cloud Storage/00 - Files & Cloud Storage Index.md",
+   "x": 700,
+   "y": 1460,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000002a",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Finance & Payments/00 - Finance & Payments Index.md",
+   "x": 1030,
+   "y": 1460,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000002b",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Food & Lifestyle/00 - Food & Lifestyle Index.md",
+   "x": 1360,
+   "y": 1460,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000002c",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Health & Fitness/00 - Health & Fitness Index.md",
+   "x": 40,
+   "y": 1610,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000002d",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Local System & Desktop/00 - Local System & Desktop Index.md",
+   "x": 370,
+   "y": 1610,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000002e",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Media & Entertainment/00 - Media & Entertainment Index.md",
+   "x": 700,
+   "y": 1610,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000002f",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Messaging & Chat/00 - Messaging & Chat Index.md",
+   "x": 1030,
+   "y": 1610,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000030",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Notes & Knowledge/00 - Notes & Knowledge Index.md",
+   "x": 1360,
+   "y": 1610,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000031",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Productivity & Office/00 - Productivity & Office Index.md",
+   "x": 40,
+   "y": 1760,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000032",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Search & Browsing/00 - Search & Browsing Index.md",
+   "x": 370,
+   "y": 1760,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000033",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Shopping & E-commerce/00 - Shopping & E-commerce Index.md",
+   "x": 700,
+   "y": 1760,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000034",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Smart Home & IoT/00 - Smart Home & IoT Index.md",
+   "x": 1030,
+   "y": 1760,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000035",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Social Media & News/00 - Social Media & News Index.md",
+   "x": 1360,
+   "y": 1760,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000036",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Tasks & Project Management/00 - Tasks & Project Management Index.md",
+   "x": 40,
+   "y": 1910,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000037",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Travel & Maps/00 - Travel & Maps Index.md",
+   "x": 370,
+   "y": 1910,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000038",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Weather & Environment/00 - Weather & Environment Index.md",
+   "x": 700,
+   "y": 1910,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "0000000000000039",
+   "type": "file",
+   "file": "skill for ai/MCP Library/Web Scraping & Automation/00 - Web Scraping & Automation Index.md",
+   "x": 1030,
+   "y": 1910,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "000000000000003a",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/00 - Video & Motion Skills Index.md",
+   "x": 1790,
+   "y": 120,
+   "width": 300,
+   "height": 100,
+   "color": "3"
+  },
+  {
+   "id": "000000000000003c",
+   "type": "group",
+   "label": "🎬 Video & Motion Skills — curated notes",
+   "x": 1750,
+   "y": 60,
+   "width": 960,
+   "height": 1500,
+   "color": "3"
+  },
+  {
+   "id": "000000000000003d",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/AI Skills Pack (qiyascc).md",
+   "x": 1790,
+   "y": 190,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000003e",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/AI Video Agent Skills (41 pack).md",
+   "x": 2090,
+   "y": 190,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000003f",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/Awesome Claude Video Skills.md",
+   "x": 2390,
+   "y": 190,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000040",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/Boring Tools - Edit Video as Text.md",
+   "x": 1790,
+   "y": 310,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000041",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/CuroSkill Video Skills.md",
+   "x": 2090,
+   "y": 310,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000042",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/Editorial Cut Craft.md",
+   "x": 2390,
+   "y": 310,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000043",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/Lookbk Free Skills.md",
+   "x": 1790,
+   "y": 430,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000044",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/My AI Video Cut.md",
+   "x": 2090,
+   "y": 430,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000045",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/Video Editing Skill Pack (vidmoat).md",
+   "x": 2390,
+   "y": 430,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000046",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/Video Editor Skills - DaVinci Resolve.md",
+   "x": 1790,
+   "y": 550,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000047",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Video Editing/Video Reader - AI Watches Video.md",
+   "x": 2090,
+   "y": 550,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000048",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/AI Promo Video Maker.md",
+   "x": 2390,
+   "y": 550,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000049",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Anidoodle.md",
+   "x": 1790,
+   "y": 670,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000004a",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Animation Styles - 39 Code Styles.md",
+   "x": 2090,
+   "y": 670,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000004b",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Anything2Explainer.md",
+   "x": 2390,
+   "y": 670,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000004c",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Claude Animated Shorts (3D Cartoon).md",
+   "x": 1790,
+   "y": 790,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000004d",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Claude Motion Design (Howseen).md",
+   "x": 2090,
+   "y": 790,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000004e",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Claude Remotion Skill - Motion Graphics.md",
+   "x": 2390,
+   "y": 790,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000004f",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Claude Shorts - Longform to Shorts.md",
+   "x": 1790,
+   "y": 910,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000050",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Explainer Video (100+ Viral Styles).md",
+   "x": 2090,
+   "y": 910,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000051",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/GBRO Collage B-Roll.md",
+   "x": 2390,
+   "y": 910,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000052",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Motion Ref - UI Motion Library.md",
+   "x": 1790,
+   "y": 1030,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000053",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Motion Video Skill (story.json).md",
+   "x": 2090,
+   "y": 1030,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000054",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Pixel2Motion - Logo Animation.md",
+   "x": 2390,
+   "y": 1030,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000055",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/SaaS Motion Video Director.md",
+   "x": 1790,
+   "y": 1150,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000056",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Shorts Studio Skills.md",
+   "x": 2090,
+   "y": 1150,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000057",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Storyboard to Video System.md",
+   "x": 2390,
+   "y": 1150,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000058",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Text-to-Lottie.md",
+   "x": 1790,
+   "y": 1270,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "0000000000000059",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Video Shotcraft (Ink Press).md",
+   "x": 2090,
+   "y": 1270,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000005a",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Motion Design/Video Talkcraft - Talking-Head Motion.md",
+   "x": 2390,
+   "y": 1270,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000005b",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Obsidian/Obsidian Skills.md",
+   "x": 1790,
+   "y": 1390,
+   "width": 280,
+   "height": 95
+  },
+  {
+   "id": "000000000000005c",
+   "type": "file",
+   "file": "skill for ai/Video & Motion Skills/Coding Skills/Andrej Karpathy Coding Guidelines.md",
+   "x": 2090,
+   "y": 1390,
+   "width": 280,
+   "height": 95
+  }
+ ],
+ "edges": [
+  {
+   "id": "0000000000000003",
+   "fromNode": "0000000000000001",
+   "fromSide": "bottom",
+   "toNode": "0000000000000002",
+   "toSide": "top",
+   "label": "520 skills"
+  },
+  {
+   "id": "0000000000000020",
+   "fromNode": "0000000000000001",
+   "fromSide": "bottom",
+   "toNode": "000000000000001f",
+   "toSide": "top",
+   "label": "480 MCP servers"
+  },
+  {
+   "id": "000000000000003b",
+   "fromNode": "0000000000000001",
+   "fromSide": "bottom",
+   "toNode": "000000000000003a",
+   "toSide": "top",
+   "label": "video & motion"
+  }
+ ]
+}

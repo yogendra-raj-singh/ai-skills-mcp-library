@@ -1,0 +1,290 @@
+[
+ {
+  "sub": "Video Editing",
+  "title": "AI Skills Pack (qiyascc)",
+  "repo": "qiyascc/ai-skills",
+  "source": "https://github.com/qiyascc/ai-skills",
+  "install": "npx skills add qiyascc/ai-skills",
+  "stars": 3,
+  "ctx": "Free agent skills for video production and advertising: render-check-fix quality loops, beat-snap re-editing, talk-head and faceless shorts, motion graphics and sound design, plus ad strategy skills."
+ },
+ {
+  "sub": "Video Editing",
+  "title": "AI Video Agent Skills (41 pack)",
+  "repo": "rhinorescuejason-cpu/ai-video-agent-skills",
+  "source": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+  "install": "npx skills add rhinorescuejason-cpu/ai-video-agent-skills",
+  "stars": 1,
+  "ctx": "Convert rough scene ideas into structured AI video generation prompts with explicit shot scale, camera movement, subject action, lighting, and consistency anchors."
+ },
+ {
+  "sub": "Video Editing",
+  "title": "Awesome Claude Video Skills - 766 Repo Directory",
+  "repo": "zhuyansen/awesome-claude-video-skills",
+  "source": "https://github.com/zhuyansen/awesome-claude-video-skills",
+  "install": "npx skills add zhuyansen/awesome-claude-video-skills",
+  "stars": 4410,
+  "ctx": "Curated directory of 766 open-source skills and toolkits that let Claude Code, Codex and other agents make video — frameworks, promo, explainers, editing, shorts, avatars, stories, motion graphics, music videos. Every repo read and security-graded, refreshed every 8 hours."
+ },
+ {
+  "sub": "Video Editing",
+  "title": "Boring Tools - Edit Video as Text",
+  "repo": "brookejlacey/boring-tools",
+  "source": "https://github.com/brookejlacey/boring-tools",
+  "install": "npx skills add brookejlacey/boring-tools",
+  "stars": 13,
+  "ctx": "Edit video as text. Cut a long take into finished social or ad renders using ffmpeg, whisper, and python, where every cut, caption, and graphic placement is a number in a file you can read and re-render. Use when the user hands you raw footage, says \"cut this\", \"make the cards bigger\", \"put the screen beside my head\", \"remove that thing on the wall\", \"give me a 15 and a 30\", or asks for captions,"
+ },
+ {
+  "sub": "Video Editing",
+  "title": "CuroSkill Video Skills",
+  "repo": "curioshot/curoskill-video-skills",
+  "source": "https://github.com/curioshot/curoskill-video-skills",
+  "install": "npx skills add curioshot/curoskill-video-skills",
+  "stars": 1,
+  "ctx": "Make a finished faceless documentary video end to end, or plan one — long-form narration script with chapters, research with sources, voiceover, visuals (stock, web/archive, AI, Three.js, Blender, FreeCAD), music/SFX, rendering and export, in English, Hindi, or Bengali. Use whenever the user wants a documentary, long-form explainer, history/science/biography/story documentary, a chaptered YouTube"
+ },
+ {
+  "sub": "Video Editing",
+  "title": "Editorial Cut Craft",
+  "repo": "Batu1-1an/editorial-cut-craft",
+  "source": "https://github.com/Batu1-1an/editorial-cut-craft",
+  "install": "npx skills add Batu1-1an/editorial-cut-craft",
+  "stars": 0,
+  "ctx": "Tool-agnostic video-editing craft rules, cut-sheet planning, and edit-review rubric for cut continuity, pacing, match cuts, speed ramps, J/L-cuts, sound bridges (whooshes, reverb tails, music drops), deadpan timing, launch hooks, and composite layering. Pairs as a craft companion with execution skills (HyperFrames, video-use, Remotion, cinetic-studio) and works standalone for DaVinci Resolve, Prem"
+ },
+ {
+  "sub": "Video Editing",
+  "title": "Lookbk Free Skills - 38 Render Skills",
+  "repo": "lookbkdev/lookbk-skills",
+  "source": "https://github.com/lookbkdev/lookbk-skills",
+  "install": "npx skills add lookbkdev/lookbk-skills",
+  "stars": 6,
+  "ctx": "38 agent skills that render finished visuals locally with no AI model or API key: videos (kinetic title drop, pixel-quest promo, phone showcase), slide decks, OG cards, diagrams, landing pages and animated hero sections."
+ },
+ {
+  "sub": "Video Editing",
+  "title": "My AI Video Cut",
+  "repo": "hyeonsangjeon/my-ai-video-cut",
+  "source": "https://github.com/hyeonsangjeon/my-ai-video-cut",
+  "install": "npx skills add hyeonsangjeon/my-ai-video-cut",
+  "stars": 0,
+  "ctx": "Edit authorized YouTube and local videos: select excerpts, cut and assemble multiple sources, retime SRT/VTT captions, translate or add Korean and other language subtitles, and optionally narrate with TTS. Use for video editing, highlights, demos, subtitle localization, 영상 다운로드, 컷 편집, 영상 취합, 다국어 자막. Markdown-first workflow using CLI tools, not a required Python pipeline."
+ },
+ {
+  "sub": "Video Editing",
+  "title": "Video Editing Skill Pack (vidmoat)",
+  "repo": "vidmoat/skills",
+  "source": "https://github.com/vidmoat/skills",
+  "install": "npx skills add vidmoat/skills",
+  "stars": 9,
+  "ctx": "Mix voice over music so every word stays clear. Sets music bed levels, ducks the music under speech without pumping (from speech timings or with a sidechain compressor), and masters the mix to a platform loudness target. Use when the user wants background music under narration, a voiceover, a podcast or a vlog, says the music drowns out or fights their voice, asks how loud music should sit, or nee"
+ },
+ {
+  "sub": "Video Editing",
+  "title": "Video Editor Skills - DaVinci Resolve",
+  "repo": "appariciojunior/video-editor-skills",
+  "source": "https://github.com/appariciojunior/video-editor-skills",
+  "install": "npx skills add appariciojunior/video-editor-skills",
+  "stars": 570,
+  "ctx": "How to find, watch and cut B-roll in a vlog - clips with no speech placed by time between talking clips, chosen by their action and story, not a fixed length. Use when footage mixes talking clips (A-roll) and silent clips, or when the creator says the B-roll pacing feels wrong."
+ },
+ {
+  "sub": "Video Editing",
+  "title": "Video Reader - AI Watches Video",
+  "repo": "junglin830/video-reader",
+  "source": "https://github.com/junglin830/video-reader",
+  "install": "npx skills add junglin830/video-reader",
+  "stars": 0,
+  "ctx": "Actually look at a video's frames instead of guessing from the title or subtitles. Use when asked to analyse what a video shows (intro or logo animation, a specific moment, motion or editing reference), find cut points, study pacing, extract frames, or answer \"what does this clip look like\". Runs scene detection first, samples frames per shot, builds timestamped contact sheets, and optionally tran"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "AI Promo Video Maker",
+  "repo": "liyupi/ai-promo-video-maker",
+  "source": "https://github.com/liyupi/ai-promo-video-maker",
+  "install": "npx skills add liyupi/ai-promo-video-maker",
+  "stars": 563,
+  "ctx": "为产品、网站、App、SaaS、开源项目、课程、AI 模型或活动制作有商业质感的宣传片（4K MP4 + 网页版），流程包括调研、需求问询、风格样帧、真实页面 4K 截图、配乐卡点、AI 旁白、混音和自动校验。用户说「做宣传片」「做产品介绍视频」「做推广视频 / 预告片」「给这个项目做个视频」，或者要求 promo video、product trailer、launch video 时使用。"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Anidoodle",
+  "repo": "alexgreensh/anidoodle",
+  "source": "https://github.com/alexgreensh/anidoodle",
+  "install": "npx skills add alexgreensh/anidoodle",
+  "stars": 3439,
+  "ctx": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Animation Styles - 39 Code Styles",
+  "repo": "deenukhan/animation-styles",
+  "source": "https://github.com/deenukhan/animation-styles",
+  "install": "npx skills add deenukhan/animation-styles",
+  "stars": 545,
+  "ctx": "Makes short silent animated videos (MP4) in 39 animation styles drawn entirely in code with Remotion, with no image or video model: whiteboard, chalkboard, notepad doodle, blueprint, pencil sketch, watercolour, crayon, one line, cel anime, flat vector, stick figure, cut-out collage, papercut, paper pop-up, shadow puppet, woodcut, engraving, silkscreen, ukiyo-e, art deco, stained glass, Memphis, st"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Anything2Explainer",
+  "repo": "Vincentwei1021/anything2explainer",
+  "source": "https://github.com/Vincentwei1021/anything2explainer",
+  "install": "npx skills add Vincentwei1021/anything2explainer",
+  "stars": 4341,
+  "ctx": "给一个主题，产出一条黑底 MG 风格（幕底可选星点或点阵波）、有配音字幕章节进度条的科普讲解视频（中文或英文；Remotion 代码动画；时长由用户定，常用 3–5 分钟）。内含可编译模板、图元库、配音/分镜/渲染工具、风格与动效规范、多 agent 分工协议与 QC 判据，以及一条完整样片（《RAG 与知识库》）作为质量标尺。Turn any topic into a narrated motion-graphics explainer video in Chinese or English, on a black canvas with a star-field or dot-field backdrop, TTS voiceover, subtitles and a chapter progress bar, every frame drawn in code with Remoti"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Claude Animated Shorts (3D Cartoon)",
+  "repo": "mromidev/claude-animated-shorts",
+  "source": "https://github.com/mromidev/claude-animated-shorts",
+  "install": "npx skills add mromidev/claude-animated-shorts",
+  "stars": 7931,
+  "ctx": "Make a ~55-70 s vertical cartoon story short in the \"2D characters in a colourful 3D world\" style (flat bean-head cartoon cards with ink outlines, painted 3D town/world with black ink lines, saturated sky, depth-of-field backgrounds, gliding cameras, voice narration, synthesized SFX + march-style music), rendered with three.js inside Remotion. Proven on \"The Bridge That Fell for a Song\" (2026-10-3"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Claude Motion Design (Howseen)",
+  "repo": "howseen-ai/claude-motion-design",
+  "source": "https://github.com/howseen-ai/claude-motion-design",
+  "install": "npx skills add howseen-ai/claude-motion-design",
+  "stars": 988,
+  "ctx": "Code-only motion design pipeline (no After Effects) for Raphaël / Howseen: launch films, showreels, product promos, LinkedIn/X videos, meme clips. Use when asked to make a motion design video, a promo/launch film, a showreel, \"remake this video\", a video from a prompt (e.g. \"make a 15s motion graphics video…\"), to change a video's music/SFX, or to prepare memes for posts. Covers the brief → beat m"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Claude Remotion Skill - Motion Graphics",
+  "repo": "haidrrrry/claude-remotion-skill",
+  "source": "https://github.com/haidrrrry/claude-remotion-skill",
+  "install": "npx skills add haidrrrry/claude-remotion-skill",
+  "stars": 2044,
+  "ctx": "Create and edit professional motion graphics videos with Remotion (React-based video). Use this skill EVERY time the user wants to create a video, edit a video, animate something, build an intro/outro/logo animation, make a Reel/Short/promo/launch video, add text animations or captions to footage, composite images and B-roll into a video, or mentions Remotion, motion graphics, video rendering, or"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Claude Shorts - Longform to Shorts",
+  "repo": "AgriciDaniel/claude-shorts",
+  "source": "https://github.com/AgriciDaniel/claude-shorts",
+  "install": "npx skills add AgriciDaniel/claude-shorts",
+  "stars": 1018,
+  "ctx": "Interactive longform-to-shortform video creator. Extracts viral-ready short clips from long videos using Claude as the orchestrator. Transcribes with faster-whisper (GPU), Claude scores and presents candidate segments interactively, user picks and adjusts, Remotion renders premium animated captions (Bold/Bounce/Clean styles), FFmpeg exports platform-optimized files (YouTube Shorts, TikTok, Instagr"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Explainer Video (100+ Viral Styles)",
+  "repo": "doorlessai/explainer-video",
+  "source": "https://github.com/doorlessai/explainer-video",
+  "install": "npx skills add doorlessai/explainer-video",
+  "stars": 7259,
+  "ctx": "Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog and MetaBallStudios in pure Three.js and Canvas code at $0 AI generation cost. Choose from 133 deterministic templates across 8 categories, including 33 developer 3D launch styles, CLI demos and Shorts. Use f"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "GBRO Collage B-Roll",
+  "repo": "pyang5166/gbro-collage-broll",
+  "source": "https://github.com/pyang5166/gbro-collage-broll",
+  "install": "npx skills add pyang5166/gbro-collage-broll",
+  "stars": 2198,
+  "ctx": "将约 5 秒口播文稿、观点句或抽象概念做成高级 editorial halftone paper-collage / 半调纸拼贴 B-roll。用户说“collage b-roll”“纸拼贴 b-roll”“半调拼贴”“拼贴风格配画面”“用这段文稿做拼贴动画”“gbro-collage-broll”，或希望把一句文稿转成拼贴视觉隐喻时，必须使用此 skill。强制采用三阶段审批：先只提视觉隐喻，用户确认后才生成彩色拼贴静帧，静帧再次确认后才默认调用 Gemini Omni Flash 生成首尾帧组装动画。默认视频模型固定为 gemini-omni-flash-preview，不再默认使用 Veo；只有用户明确指定其他模型时才切换。"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Motion Ref - UI Motion Library",
+  "repo": "joepUI/motion-ref-skill",
+  "source": "https://github.com/joepUI/motion-ref-skill",
+  "install": "npx skills add joepUI/motion-ref-skill",
+  "stars": 15,
+  "ctx": "UI 动效参考库，帮你给产品加上合适的动画。不需要懂动效 — 描述你的产品场景（页面加载慢、用户点了没反应、想让页面高级一点），直接推荐方案 + 代码。触发词：页面没动画、交互没反馈、怎么加动效、让页面动起来、加载太慢怎么办、想让产品高级一点、motion ref。"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Motion Video Skill (story.json)",
+  "repo": "Clad012/motion-video-skill",
+  "source": "https://github.com/Clad012/motion-video-skill",
+  "install": "npx skills add Clad012/motion-video-skill",
+  "stars": 4,
+  "ctx": "Make playful, polished motion-graphics videos (explainers on any topic, product promos, teasers, announcements, tutorials, social clips for TikTok/Reels/Shorts or 16:9) from a single story.json. Kinetic typography and drawn UI cards (quizzes, timelines, charts, rankings, myth/fact flips, definitions, profiles, quotes, feature cards, stats, checklists), voices synced word by word from any text-to-s"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Pixel2Motion - Logo Animation",
+  "repo": "nolangz/pixel2motion",
+  "source": "https://github.com/nolangz/pixel2motion",
+  "install": "npx skills add nolangz/pixel2motion",
+  "stars": 2839,
+  "ctx": "Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and IoU optimized as high as reasonably possible without a fixed global threshold, then into a choreographed logo animation delivered as standalone JS-rendered HTML, applying Disney's 12 animation principles. Use when asked to animate a logo, build a logo reveal / splash screen / bra"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "SaaS Motion Video Director",
+  "repo": "Reqeique/saas-motion-video-director",
+  "source": "https://github.com/Reqeique/saas-motion-video-director",
+  "install": "npx skills add Reqeique/saas-motion-video-director",
+  "stars": 1,
+  "ctx": "Single-style AI SaaS product film director dedicated exclusively to the 2026 Editorial Agentic Product Film style (unified from Apollo/EliseAI, Meet ChatGPT Work, and Perplexity Computer): warm off-white orthographic 2D macro UI, electric violet accents, blur-rack/typed kinetic interstitials, live Working timer rails, app-icon action carousels, subagent progress tables, clickable file-chip to live"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Shorts Studio Skills",
+  "repo": "fahniazz/shorts-studio-skills",
+  "source": "https://github.com/fahniazz/shorts-studio-skills",
+  "install": "npx skills add fahniazz/shorts-studio-skills",
+  "stars": 1208,
+  "ctx": "Make word-synced captions for a short as a SEPARATE green-screen clip (plus optional ProRes 4444 alpha) for After Effects - white uppercase text, black outline, hard drop shadow, 2-3 words at a time, centred low on the frame, kept clear of the YouTube Shorts UI, timed to the narration voice. Use when the user asks for captions, subtitles, \"caption greenscreen\", \"teks ikut suara\", or \"captions skil"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Storyboard to Video System",
+  "repo": "0xSero/storyboard-to-video-system",
+  "source": "https://github.com/0xSero/storyboard-to-video-system",
+  "install": "npx skills add 0xSero/storyboard-to-video-system",
+  "stars": 65,
+  "ctx": "Produce consistent illustrated explainer stills and silent videos from a written story with this repo (story spec JSON → Codex image model stills → style repaints → MiniMax H3 first/last-frame clips on WanGP GPU nodes → stitched videos). Use for new scenarios, new styles, or re-renders. Not for single one-off images or text-to-video without approved stills."
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Text-to-Lottie",
+  "repo": "diffusionstudio/lottie",
+  "source": "https://github.com/diffusionstudio/lottie",
+  "install": "npx skills add diffusionstudio/lottie",
+  "stars": 5946,
+  "ctx": "Create, edit, or fix Lottie/Bodymovin JSON animations for the local Skia Skottie player. Use for text-to-Lottie, SVG/logo/type animation, loaders/icons, state feedback, UI microinteractions, lower thirds, diagrams, data/stat/chart animations, product promos, scene/camera motion, visual effects, scene edits, slots/controls, and Skottie debugging."
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Video Shotcraft (Ink Press)",
+  "repo": "Vincentwei1021/video-shotcraft",
+  "source": "https://github.com/Vincentwei1021/video-shotcraft",
+  "install": "npx skills add Vincentwei1021/video-shotcraft",
+  "stars": 29512,
+  "ctx": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects in an existing product video or shot, including candidate-only SFX searches. 用真实页面、镜头卡与 Ink Press 模"
+ },
+ {
+  "sub": "Motion Design",
+  "title": "Video Talkcraft - Talking-Head Motion",
+  "repo": "Vincentwei1021/video-talkcraft",
+  "source": "https://github.com/Vincentwei1021/video-talkcraft",
+  "install": "npx skills add Vincentwei1021/video-talkcraft",
+  "stars": 2999,
+  "ctx": "终极口播视频 skill：中文口播稿 + 成品配音 → CPU 字级时间戳 → SHOTBOOK 层矩阵分镜 → Remotion 电影感成片（横屏默认/竖屏）。当用户要\"做口播视频\"、\"解说/科普视频\"、\"把文案变成视频\"、\"给配音配画面动效\"时使用。默认使用成品配音，可选 Fish Audio 从稿子合成配音与时间戳；数字人生成技术不在本 skill 内（人物素材是输入）。含统一视觉语言（Apple 范式）、108 张动效配方卡、镜头三面分层工作单、七层镜头反PPT系统（极缓推拉相机/让位，运动做减法）、六式运动承接转场（每式一卡）、长镜头世界画布、anime.js+three.js 桥、自动静止检测 + 独立 subagent 评估循环。"
+ },
+ {
+  "sub": "Obsidian",
+  "title": "Obsidian Agent Skills (official)",
+  "repo": "obsidianmd/obsidian-skills",
+  "source": "https://github.com/obsidianmd/obsidian-skills",
+  "install": "npx skills add https://github.com/obsidianmd/obsidian-skills",
+  "stars": null,
+  "ctx": "Official Obsidian skills that teach AI agents Obsidian Flavored Markdown (wikilinks, embeds, callouts, properties), Obsidian Bases (.base), JSON Canvas (.canvas), the Obsidian CLI, Obsidian Headless sync and Defuddle web-to-markdown extraction."
+ },
+ {
+  "sub": "Coding Skills",
+  "title": "Andrej Karpathy Coding Guidelines",
+  "repo": "multica-ai/andrej-karpathy-skills",
+  "source": "https://github.com/multica-ai/andrej-karpathy-skills",
+  "install": "",
+  "stars": null,
+  "ctx": "One `CLAUDE.md` of four principles derived from Andrej Karpathy's observations on LLM coding pitfalls: think before coding, simplicity first, surgical changes, goal-driven execution."
+ }
+]

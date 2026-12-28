@@ -1,0 +1,31 @@
+# Browser Automation & Playwright
+
+> 20 agent skills in this category. Everything here is an open-source GitHub repo that ships a `SKILL.md` (or plugin) for AI coding agents.
+
+[← All categories](../README.md)
+
+| # | Skill / Repo | ★ Stars | What it does | Install |
+|---|---|---|---|---|
+| 1 | [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills) | 548 | 19 Claude Code skills for Higgsfield AI — automate image generation, Seedance 2.0 video creation, and full UGC ad pipelines with Playwright browser automation | `npx skills add AKCodez/higgsfield-claude-skills` |
+| 2 | [ianho7/ai-friendly-web-design-skill](https://github.com/ianho7/ai-friendly-web-design-skill) | 77 | A skill for coding agents that build, review, and refactor Web UI that should be easier for humans, screen readers, browser automation, Playwright tests, and AI agents to understand and operate. | `npx skills add ianho7/ai-friendly-web-design-skill` |
+| 3 | [GabrielGargiuloDev/google-flow-mcp](https://github.com/GabrielGargiuloDev/google-flow-mcp) | 22 | MCP server to generate images & video on Google Flow via a Google AI Pro subscription (browser automation, Playwright+CDP). Ships a Claude Code skill. Images free, video uses Flow credits. | `npx skills add GabrielGargiuloDev/google-flow-mcp` |
+| 4 | [appautomaton/webmaton](https://github.com/appautomaton/webmaton) | 22 | Portable web-research and browser-automation SKILLs for Claude Code, Codex, and OpenCode — Playwright, Chrome DevTools, nodriver, and HTML-to-Markdown. | `npx skills add appautomaton/webmaton` |
+| 5 | [tau-breath/playwright-undetected-skill](https://github.com/tau-breath/playwright-undetected-skill) | 8 | Claude Code Skill for browser automation with bot detection bypass. Localhost testing, screenshots, UI interactions. Patchright-based undetected Playwright. | `npx skills add tau-breath/playwright-undetected-skill` |
+| 6 | [VinuBalagopalAP/claudforge](https://github.com/VinuBalagopalAP/claudforge) | 8 | Automate packaging and uploading of Claude skills with validation, zipping, and browser integration. | `npx skills add VinuBalagopalAP/claudforge` |
+| 7 | [SamCuipogobongo/x-collect](https://github.com/SamCuipogobongo/x-collect) | 7 | X/Twitter topic intelligence skill for Claude Code. Scrapes real tweets, engagement metrics, and KOL accounts via Playwright browser automation. | `npx skills add SamCuipogobongo/x-collect` |
+| 8 | [Veer376/browser-sense](https://github.com/Veer376/browser-sense) | 6 | Browser skill for Claude Code, Codex and Antigravity. Give your agent ears: it uses a real Chrome, waits until a page changes, and carries on. Browser automation on Playwright CLI. | `npx skills add Veer376/browser-sense` |
+| 9 | [akaihola/playwright-py-skill](https://github.com/akaihola/playwright-py-skill) | 5 | Claude Code Skill for browser automation with Playwright. Model-invoked - Claude autonomously writes and executes custom automation for testing and validation. | `npx skills add akaihola/playwright-py-skill` |
+| 10 | [pencil20388-eng/browser-automation-skills](https://github.com/pencil20388-eng/browser-automation-skills) | 5 | 🌐 Drop-in skills that teach Claude Code, Cursor & Codex CLI how to automate browsers. Playwright, Selenium, Puppeteer, Web Scraping, AdsPower & more. | `npx skills add pencil20388-eng/browser-automation-skills` |
+| 11 | [denniscalazans/denniscalazans-plugins](https://github.com/denniscalazans/denniscalazans-plugins) | 4 | Claude Code plugin marketplace — skills and agents for thinking workflows, code quality, browser automation, adversarial implementation pipelines, and service integrations | `npx skills add denniscalazans/denniscalazans-plugins` |
+| 12 | [wrsmith108/dev-browser-claude-skill](https://github.com/wrsmith108/dev-browser-claude-skill) | 3 | Claude Code skill for browser automation with persistent page state. Fork of SawyerHood/dev-browser. | `npx skills add wrsmith108/dev-browser-claude-skill` |
+| 13 | [tau-breath/browser-use-skill](https://github.com/tau-breath/browser-use-skill) | 3 | Claude Code Skill wrapping official browser-use library. Two modes: Direct Mode (Claude controls browser via Vision, no API key!) + Subagent Mode (autonomous task execution). Session persistence, full automation. | `npx skills add tau-breath/browser-use-skill` |
+| 14 | [RyanCollinsAI/playwright-personas](https://github.com/RyanCollinsAI/playwright-personas) | 2 | Multi-account browser automation toolkit on top of @playwright/cli — persistent logins, Google CDP-block bypass, and a Claude Code Skill. One-line install for macOS, Linux, Windows. | `npx skills add RyanCollinsAI/playwright-personas` |
+| 15 | [pencil20388-eng/adspower-skill](https://github.com/pencil20388-eng/adspower-skill) | 2 | 🌐 Claude Code skill for AdsPower antidetect browser — manage profiles, proxies, cookies, and fingerprints through natural language | `npx skills add pencil20388-eng/adspower-skill` |
+| 16 | [khalidstark/linkedin-mcp](https://github.com/khalidstark/linkedin-mcp) | 2 | MCP server that gives Claude control over your LinkedIn profile — update headline, summary, skills, certifications, and publish posts via browser automation. | `npx skills add khalidstark/linkedin-mcp` |
+| 17 | [RhythrosaLabs/otto-mate-2](https://github.com/RhythrosaLabs/otto-mate-2) | 2 | Ottomate — universal AI agent workbench: 190+ connectors, 200+ skills, browser automation, visual pipelines, cron scheduler. Powered by Claude, GPT-4o, Gemini. | `npx skills add RhythrosaLabs/otto-mate-2` |
+| 18 | [brainqub3/os_browser_automation_skills](https://github.com/brainqub3/os_browser_automation_skills) | 1 | Browser automation skill for claude code with playwright | `npx skills add brainqub3/os_browser_automation_skills` |
+| 19 | [Superionichuan/notebooklm-skill](https://github.com/Superionichuan/notebooklm-skill) | 1 | NotebookLM automation skill for Claude Code - browser automation with Playwright | `npx skills add Superionichuan/notebooklm-skill` |
+| 20 | [delezi2020/weibo-archiver-skill](https://github.com/delezi2020/weibo-archiver-skill) | 1 | Claude Code skill - Archive Weibo (微博) user posts via Playwright browser automation | `npx skills add delezi2020/weibo-archiver-skill` |
+
+---
+Part of the **AI Skills & MCP Library** · [Back to all categories](../README.md)
