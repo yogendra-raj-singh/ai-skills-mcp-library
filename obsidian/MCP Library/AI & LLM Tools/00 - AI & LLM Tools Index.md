@@ -7,7 +7,7 @@ tags: [index, mcp, ai-llm-tools]
 # AI & LLM Tools — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for ai & llm tools. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for ai & llm tools. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, ai-llm-tools]
 - [[unibaseio - membase-mcp]] — Save and query agent memory in a distributed way with Membase.
 - [[kaliaboi - mcp-zotero]] — Work with collections and sources in your Zotero Cloud library.
 - [[Cavinooo - claude-find]] — Retrieve memory from across your Claude Code sessions on demand.
+- [[CheMiguel23 - MemoryMesh]] — Graph-based memory focused on AI role-play and story generation.
+- [[MyAgentHubs - aimemo]] — Local, dependency-free memory server shipped as a single binary.
+- [[tenequm - pond]] — Lossless archive and search for AI agent sessions across clients.
+- [[gordonkjlee - facthouse]] — Local memory engine for AI tools, stored in a SQLite file you own.
+- [[vectorize-io - hindsight]] — Hindsight: long-term memory for AI agents modeled on human memory.
+- [[nazar256 - memheaven]] — Self-hosted, remotely accessible shared long-term memory for AI agents.
+- [[0xshellming - mcp-summarizer]] — Summarize plain text, web pages, PDF documents, EPUB books and HTML content.
+- [[TechDocsStudio - biel-mcp]] — Answer questions from your product documentation using Biel.ai's RAG system.
+- [[doobidoo - MCP-Context-Provider]] — Static server providing persistent tool-specific context and rules to AI models.
+- [[bh-rat - context-awesome]] — Search curated awesome lists and fetch the most relevant resources for your agent.
+- [[jaimenbell - rag-mcp]] — Minimal local RAG that vector-searches a document corpus and returns cited passages.
+- [[Ikalus1988 - MisakaNet]] — Agent failure memory: search verified debugging lessons from real engineering sessions.
+- [[pathrule - mcp]] — Path-scoped team memories, rules and skills for coding agents from Pathrule workspaces.
+- [[doobidoo - mcp-memory-service]] — Memory service with semantic search, persistent storage and autonomous memory consolidation.
+- [[0spoon - seamless]] — Local-first shared memory and task coordination for AI coding agents, stored as Markdown files.
+- [[AshutoshRaj97 - agentready-mcp]] — Index any website and ask questions about it, with cited answers grounded in its content via RAG.
+- [[yonro - memory-os-cli]] — XMemo: user-owned agent memory to save, search, recall and manage scoped memories across AI tools.
+- [[epicsagas - alcove]] — On-demand BM25 search over private project docs for coding agents, keeping docs out of public repos.
+- [[Rarefied-Earth - groundwork]] — Company state for operating small businesses: brand, voice, charter, priorities, modules and skills.
+- [[jinzcdev - markmap-mcp-server]] — Convert Markdown into interactive markmap mind maps with PNG/JPG/SVG export and live browser preview.

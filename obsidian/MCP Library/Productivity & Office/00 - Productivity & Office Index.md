@@ -7,7 +7,7 @@ tags: [index, mcp, productivity-office]
 # Productivity & Office — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for productivity & office. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for productivity & office. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, productivity-office]
 - [[rhylthyme - rhylthyme-mcp]] — Plan multi-track schedules a person follows against a clock (recipes, lab protocols, event run-of-shows, workouts): validate programs, find the critical path and resource · ✅ official
 - [[wyattjoh - calendar-mcp]] — Access macOS Calendar events.
 - [[takumi0706 - google-calendar-mcp]] — Interface with the Google Calendar API.
+- [[MarkusPfundstein - mcp-gsuite]] — Integration with Gmail and Google Calendar.
+- [[Jobicy - remote-jobs-mcp-server]] — Search, filter and retrieve live remote job listings from Jobicy.
+- [[ellmos-ai - n8n-manager-mcp]] — Manage n8n workflows: CRUD, synchronization, inspection and execution.
+- [[A1-x-Tech - mcp-google-forms]] — Google Forms: create and publish forms, manage questions and read responses.
+- [[giuseppe-coco - Google-Workspace-MCP-Server]] — Interact with Google Calendar, Gmail, Drive and other Google Workspace apps.
+- [[timergy-app - timergy]] — Doodle-style scheduling polls: create polls, vote, get results and finalize.
+- [[conorbronsdon - gws-mcp-server]] — Google Workspace tools for Drive, Sheets, Calendar, Docs and Gmail via the gws CLI.
+- [[JayOfemi - byakugan]] — Local AI-text analysis: AI detection, exact AI-tell spans, a reuse check and a grammar pass.
+- [[OperatorNest - mcp-tools]] — Calculate API and subscription costs, shared meeting times, recurring schedules and cron matches.
+- [[donggyun112 - keymem]] — Associative key-graph memory for LLM agents: recall by association rather than vector similarity.
+- [[manavmishra - ZeroSlop]] — Score and edit AI-assisted prose, with checks for changes to names, numbers, quotations and links.
+- [[6figr-com - jobgpt-mcp-server]] — JobGPT: search jobs, auto-apply, generate tailored resumes, track applications and find recruiters.
+- [[taylorwilsdon - google_workspace_mcp]] — Google Workspace integration covering Calendar, Drive, Gmail, Docs, Forms, Chat, Slides and Sheets.
+- [[A1-x-Tech - mcp-google-contacts]] — Google Contacts (People API): search, create, update and delete contacts, and manage contact groups.
+- [[n24q02m - workspace]] — Google Workspace MCP server for Drive, Docs, Sheets, Slides, Gmail, and Calendar with per-user OAuth.
+- [[gambadio - apple-productivity-mcp]] — 133 tools for local Apple apps, iWork documents, files and media, plus optional allowlisted Shortcuts.
+- [[wisflux - docmost-local-mcp]] — Read and write spaces, pages, comments and members in self-hosted Docmost, including the Community Edition.
+- [[proompteng - bilig]] — Headless WorkPaper server for spreadsheet formulas, workbook edits, JSON persistence and verified readback.
+- [[gomission - mcp]] — Mission's MCP proxy holds consequential tool calls before execution and records the exact action for review.
+- [[A1-x-Tech - mcp-google-docs]] — Google Docs API: read documents as text, structure or Markdown, and edit ranges, styles, tables and comments.

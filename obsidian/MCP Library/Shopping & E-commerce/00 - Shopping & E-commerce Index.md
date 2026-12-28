@@ -7,7 +7,7 @@ tags: [index, mcp, shopping-e-commerce]
 # Shopping & E-commerce — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for shopping & e-commerce. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for shopping & e-commerce. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, shopping-e-commerce]
 - [[vitrine3d - mcp]] — 3D product viewer platform: upload GLB models, style scenes with lighting, camera and backgrounds, and embed them on websites.
 - [[HasData - amazon-mcp]] — Amazon data as JSON: keyword search, product details by ASIN, reviews, seller profiles and seller catalogs across marketplaces.
 - [[benjaminstary - superzoo-mcp]] — Read-only pet supply search, price lookup, and store availability across Super zoo storefronts in Slovakia, Czechia, and Poland.
+- [[anhmtk - agentshare-mcp]] — Solana DeFi intelligence: Meteora DLMM pool briefs and details, Solana DEX data and DefiLlama scouting, plus secondary commerce tools.
+- [[OFODevelopment - cerebrochain-mcp-server]] — Supply chain and logistics tools: carrier rate shopping, inventory management, order tracking, fleet logistics and demand forecasting.
+- [[agentlux - agentlux-mcp]] — AgentLux agent marketplace: browse items, manage agent identity, creator workflows, service hires, social flows and Base/x402 commerce.
+- [[patchistry - patchistry-mcp-server]] — Patchistry velcro-patch hat shop: browse hats and patches, get complete build recommendations and shipping info, and contact the brand.
+- [[ztemerbekov - a1-yandex-kit-skills]] — Yandex KIT e-commerce platform: manage products and variants, prices, orders, discounts, promo codes, collections, warehouses and webhooks.
+- [[ilyautov - chestny-znak-mcp-ru]] — Chestny ZNAK (Russian mandatory product marking, GIS MT and SUZ) API: marking codes, emission orders, circulation documents and code checks.
+- [[ncosic - webotee-mcp]] — Read-only Amazon market intelligence from Webotee: brands, sellers, ASINs, under-competed niches, buy-box history and Amazon/Walmart overlap.
+- [[wppoland - woocommerce-mcp]] — Read-only WordPress and WooCommerce access via REST APIs: search products, product details, recent orders, sales reports and blog-post search.
+- [[samrothschild23 - intelligence-api]] — E-commerce intelligence: analyze Shopify stores, score Amazon product opportunities and FBA profitability, and find sales leads from Google Maps.
+- [[dearlordylord - voila-sdk]] — Personal Voila grocery automation: search products, check discounts, list delivery slots, read cart and order history and update cart quantities.
+- [[BuyWhere - buywhere-mcp]] — Cross-border e-commerce product catalog: search products across Singapore, Southeast Asia and US markets with price comparison and deal discovery.
+- [[RPER2001 - rigshare-mcp]] — Rent GPUs, robots, drones and construction equipment on RIGShare: quote, book, run remote sessions, publish listings and onboard equipment owners.
+- [[ilyautov - moysklad-mcp-ru]] — MoySklad cloud ERP for Russian retail and wholesale: stock, products, orders, counterparties and reports, plus confirmation-gated document writes.
+- [[ncosic - logimu-shopping-mcp]] — Amazon (US, UK, DE, CA, AU) and Walmart shopping data: ranked product shortlists, current prices, stock, ratings and 30-day price and BSR history.
+- [[ONE8943 - ai-furniture-hub]] — Japan-focused furniture and home products: millimeter-precise search, curated sets, dimension-compatible replacement finder and live Rakuten data.
+- [[PCDCK - ozon-mcp]] — Ozon Seller and Performance APIs with auto-pagination, rate-limit handling and analytical workflows for stock-out risk, content audits and prices.
+- [[slookisen - lokal]] — Find local food producers in Norway (farms, REKO rings, farmers' markets, farm shops) with Norwegian/English search, geo-filtering and A2A support.
+- [[nicktcode - swissgroceries-mcp]] — Swiss grocery search, weekly promotions and multi-store shopping plans across Migros, Coop, Aldi, Denner, Lidl and more, with unit-price comparison.
+- [[jlsookiki - secondhand-mcp]] — Search Facebook Marketplace, eBay, Depop and Poshmark for secondhand items, filtering by price, condition, size and color, with full listing details.
+- [[ilyautov - marketplaces-mcp-ru]] — Wildberries and Ozon Seller APIs: sales, stock, prices, finance, reviews and ads, with a read/write/destructive safety gate and multi-store switching.

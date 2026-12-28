@@ -1,6 +1,6 @@
 # 🛠 Skill Library
 
-**26 categories × 20 skills = 520 agent skill packs.**
+**26 categories × 40 skills = 1040 agent skill packs.**
 
 ## [Software Engineering & Coding]( software-engineering-coding/README.md )
 
@@ -10,15 +10,15 @@
 
 ## [Agent Frameworks & Orchestration]( agent-frameworks-orchestration/README.md )
 
+- [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) — The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
 - [gadievron/raptor](https://github.com/gadievron/raptor) — Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating r
-- [managedcode/dotnet-skills](https://github.com/managedcode/dotnet-skills) — One of the largest .NET-focused skill collections for AI coding assistants, with a catalog, CLI, and orchestration agent
-- [dsifry/metaswarm](https://github.com/dsifry/metaswarm) — A self-improving multi-agent orchestration framework for Claude Code, Gemini CLI, and Codex CLI — 18 agents, 13 skills, 
+- [alexeyw/lot-map](https://github.com/alexeyw/lot-map) — Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, 
 
 ## [Web Frontend & UI Design]( web-frontend-ui-design/README.md )
 
 - [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) — UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refi
+- [wilwaldon/Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) — Everything I've found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLA
 - [Anionex/agent-vision-toolkit](https://github.com/Anionex/agent-vision-toolkit) — 为纯文本模型"看图“设计更好的视觉工具箱和技能，支持多图理解，图片问答，前端UI还原、GUI 自动化等，并可选无缝接入多个主流agent，直接识别粘贴图片｜ A vision toolkit and skill designed for t
-- [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) — The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tastefu
 
 ## [Backend & APIs]( backend-apis/README.md )
 
@@ -46,15 +46,15 @@
 
 ## [Security & AppSec]( security-appsec/README.md )
 
-- [harshdhamaniya/mobile-security-skill](https://github.com/harshdhamaniya/mobile-security-skill) — Claude Code skill + 18 AI agents for Android & iOS mobile app security audits. OWASP MASVS/MASTG-aligned, with adversari
-- [lachydotmcg/slopsec](https://github.com/lachydotmcg/slopsec) — A Claude Code skill that security-audits vibe-coded SaaS apps. 50 common ways AI-generated apps get pwned, turned into a
-- [NovaCode37/claude-security-skills](https://github.com/NovaCode37/claude-security-skills) — Eight security skills for Claude Code with no dependencies: standard library only, tested, and usable as a CI step. Secr
+- [dagoSte/squadra](https://github.com/dagoSte/squadra) — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound
+- [aiskillstore/marketplace](https://github.com/aiskillstore/marketplace) — Security-audited skills for Claude, Codex & Claude Code. One-click install, quality verified.
+- [sssmmmwww/wxmini-security-audit](https://github.com/sssmmmwww/wxmini-security-audit) — 微信小程序全自动安全审计 Skill，基于 Claude Code Agent Teams。7 Agent 协作，覆盖敏感信息、API接口、加密分析、漏洞分析四大维度。采用脚本+LLM双层架构，脚本保证覆盖率，LLM保证准确率。
 
 ## [AI, ML & LLM Engineering]( ai-ml-llm-engineering/README.md )
 
 - [MemTensor/MemOS](https://github.com/MemTensor/MemOS) — Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with
-- [stone16/harness-engineering-skills](https://github.com/stone16/harness-engineering-skills) — Run AI coding agents unattended for hours and ship PRs worth merging. Cybernetics-based multi-agent orchestration + cros
-- [seed-forge/harness-ai-kit](https://github.com/seed-forge/harness-ai-kit) — Package manager for AI agent assets — 42 skills, 5 CLIs, 1 plugin. Skills for AI/LLM agent engineering, eval-driven dev,
+- [NVIDIA/skills](https://github.com/NVIDIA/skills) — Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical 
+- [nduckmink/arkon](https://github.com/nduckmink/arkon) — Arkon: Enterprise AI Knowledge Hub & MCP Server. Self-hosted knowledge base for teams to manage RAG contexts, access pol
 
 ## [Data Science & Analytics]( data-science-analytics/README.md )
 
@@ -65,14 +65,14 @@
 ## [Video Editing & Motion Design]( video-editing-motion-design/README.md )
 
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 mo
-- [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) — Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional moti
-- [mattypark/Motion-graphics-skill](https://github.com/mattypark/Motion-graphics-skill) — Best Motion graphics and video editing skill for Claude Code, Codex and Cursor. Plan, animate, edit, caption and sound-d
+- [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) — Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driv
+- [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) — AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packag
 
 ## [Image Generation & Visual Design]( image-generation-visual-design/README.md )
 
 - [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) — ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
+- [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude) — AI image generation skill for Claude Code - Creative Director powered by Gemini
 - [sunchaokun/PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) — Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode control, AI ima
-- [hassancs91/claude-image-generation](https://github.com/hassancs91/claude-image-generation) — Connect Claude to image generation with Agent Skills. Three levels: a zero-cost code-based design engine, a Three.js 3D 
 
 ## [Audio, Voice & Music]( audio-voice-music/README.md )
 
@@ -100,15 +100,15 @@
 
 ## [Knowledge Management & Obsidian]( knowledge-management-obsidian/README.md )
 
-- [howdeploy/ObsidianDataWeave](https://github.com/howdeploy/ObsidianDataWeave) — A toolkit of Claude skills and user guides that turns NotebookLM notes into an Obsidian MOC + Zettelkasten knowledge sys
-- [Nodewarrior/spine](https://github.com/Nodewarrior/spine) — Spine Architecture — A self-developing knowledge management system for Claude Code. Bridges AI memory to an Obsidian vau
-- [r007b34r/opencode-obsidian-knowledge-workflow](https://github.com/r007b34r/opencode-obsidian-knowledge-workflow) — 7 AKU-architected skills for OpenCode + Obsidian MCP: obsidian-mcp, inbox-triage, connection-review, weekly-synthesis, c
+- [917Dhj/DeepPaperNote](https://github.com/917Dhj/DeepPaperNote) — Turn one dense paper into an Obsidian note worth keeping: read the way its field reads it, linked to the papers already 
+- [chenxiachan/xhs-claude-skills](https://github.com/chenxiachan/xhs-claude-skills) — Claude Code slash commands for extracting Xiaohongshu posts into Obsidian notes
+- [louisfb01/obsidian-agent-vault-template](https://github.com/louisfb01/obsidian-agent-vault-template) — A ready-to-use Obsidian vault for running an AI agent (Claude, Codex, etc.) as a personal OS: skills, grounding notes, a
 
 ## [Marketing, SEO & Growth]( marketing-seo-growth/README.md )
 
+- [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) — Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, p
+- [Affitor/affiliate-skills](https://github.com/Affitor/affiliate-skills) — 50 AI agent skills for affiliate marketing. Research trending content, write data-backed posts, generate infographics, b
 - [OpenClaudia/openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills) — 78 open-source marketing skills for Claude Code, Codex, and other AI coding agents. SEO, GEO, content, email, ads, analy
-- [growthack88/growth-marketing-os](https://github.com/growthack88/growth-marketing-os) — Growth Marketing OS | Mahmoud Omar — open-source AI marketing prompts, Claude skills, agents & growth playbooks (EN + AR
-- [adityaarsharma/youtube-marketing-skills](https://github.com/adityaarsharma/youtube-marketing-skills) — Open-source agent-agnostic YouTube growth toolkit — 21 AI commands + live channel MCP. Works with Claude Code, Cursor, C
 
 ## [Business, Finance & Spreadsheets]( business-finance-spreadsheets/README.md )
 
@@ -118,15 +118,15 @@
 
 ## [Productivity & Automation]( productivity-automation/README.md )
 
-- [browserwing/browserwing](https://github.com/browserwing/browserwing) — BrowserWing turns your browser actions into MCP commands Or Claude Skill, allowing AI agents to control browsers efficie
-- [agent-sh/agentsys](https://github.com/agent-sh/agentsys) — AI writes code. This automates everything else · 24 plugins · 49 agents · 44 skills · for Claude Code, OpenCode, Codex, 
-- [karanb192/awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) — 🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivi
+- [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
+- [refly-ai/refly](https://github.com/refly-ai/refly) — The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Bu
+- [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) — A curated collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capa
 
 ## [Mobile Development]( mobile-development/README.md )
 
-- [awesome-skills/mobile-app-design](https://github.com/awesome-skills/mobile-app-design) — Comprehensive mobile app UI/UX design skill for Claude Code - iOS, Android, accessibility, React Native best practices
-- [Birkenpapier/ai-app-cloner](https://github.com/Birkenpapier/ai-app-cloner) — Clone a mobile app into a working Expo / React Native project from screenshots. An open-source Claude Code skill.
-- [rahimdev4/app-store-audit-skill](https://github.com/rahimdev4/app-store-audit-skill) — AI-powered pre-submission audit for Apple App Store & Google Play Store. 140+ rules across 21 categories to catch reject
+- [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) — Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible w
+- [ai-dashboad/flutter-skill](https://github.com/ai-dashboad/flutter-skill) — AI-powered E2E testing for 10 platforms. 253 MCP tools. Zero config. Works with Claude, Cursor, Windsurf, Copilot. Test 
+- [cometchat/cometchat-skills](https://github.com/cometchat/cometchat-skills) — Add CometChat chat & messaging and voice & video calls to any React, Next.js, React Native, Angular, Android, iOS, or Fl
 
 ## [Game Development & 3D]( game-development-3d/README.md )
 
@@ -148,14 +148,14 @@
 
 ## [Data Engineering & Pipelines]( data-engineering-pipelines/README.md )
 
-- [ddgope/Data-Pipelines-with-Airflow](https://github.com/ddgope/Data-Pipelines-with-Airflow) — This project helps me to understand the core concepts of Apache Airflow. I have created custom operators to perform task
-- [vaquarkhan/data-engineering-agent-skills](https://github.com/vaquarkhan/data-engineering-agent-skills) — Production-grade Agent Skills for data engineering AI agents: 73 workflows, platform presets, safe backfill/replay, Kafk
-- [AnMol12499/Reddit-Analytics-Integration-Platform](https://github.com/AnMol12499/Reddit-Analytics-Integration-Platform) — Project was based on an interest in Data Engineering, ETL pipeline.  It also provided a good opportunity to develop skil
+- [dbt-labs/dbt-agent-skills](https://github.com/dbt-labs/dbt-agent-skills) — A curated collection of Agent Skills for working with dbt, to help AI agents understand and build dbt projects.
+- [DataWithBaraa/claude-code-data-engineering-skills](https://github.com/DataWithBaraa/claude-code-data-engineering-skills) — 16 Claude Code skills for data engineers: profile a new source, investigate a failed run, review a change, document the 
+- [AltimateAI/data-engineering-skills](https://github.com/AltimateAI/data-engineering-skills) — Skills related to Data Engineering Work for Claude Code
 
 ## [Browser Automation & Playwright]( browser-automation-playwright/README.md )
 
+- [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) — A Claude Skill to give your agent the ability to use a web browser
 - [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills) — 19 Claude Code skills for Higgsfield AI — automate image generation, Seedance 2.0 video creation, and full UGC ad pipeli
-- [ianho7/ai-friendly-web-design-skill](https://github.com/ianho7/ai-friendly-web-design-skill) — A skill for coding agents that build, review, and refactor Web UI that should be easier for humans, screen readers, brow
-- [GabrielGargiuloDev/google-flow-mcp](https://github.com/GabrielGargiuloDev/google-flow-mcp) — MCP server to generate images & video on Google Flow via a Google AI Pro subscription (browser automation, Playwright+CD
+- [aaitor/skill-video-studio](https://github.com/aaitor/skill-video-studio) — Claude Code skill for product videos: real browser capture, branded composition, and local mastering.
 
 [← Back to root](../README.md)

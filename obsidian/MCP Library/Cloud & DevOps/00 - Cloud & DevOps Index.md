@@ -7,7 +7,7 @@ tags: [index, mcp, cloud-devops]
 # Cloud & DevOps — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for cloud & devops. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for cloud & devops. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, cloud-devops]
 - [[netdata - netdataNetdata]] — Discovery, exploration, reporting and root cause analysis over Netdata metrics, logs, systems, containers, processes and network connections. · ✅ official
 - [[localstack - localstack-mcp-server]] — Manage LocalStack local AWS environments: lifecycle operations, infrastructure deployments, log analysis, fault injection and state management. · ✅ official
 - [[bartekrutkowski - watchgoose-mcp]] — Monitor cron jobs, backups, Kubernetes jobs and other scheduled tasks in Watchgoose. Read-only by default; check changes require explicit consent. · ✅ official
+- [[tp322d - lastping-app]] — Dead man's switch monitoring for AI agents, cron jobs and CI/CD pipelines: alerts when runs go silent, stall, fail or loop, with incident details. · ✅ official
+- [[uptybots - mcp-server]] — Uptime monitoring for websites, APIs, SSL certificates, domain expiry, ping and TCP/UDP ports: manage monitors and view incidents and uptime history. · ✅ official
+- [[HostTracker - mcp]] — Website uptime monitoring: instant HTTP, ping, port, DNS, WHOIS, blacklist and page-speed checks, plus monitors, webhooks, incidents and status pages. · ✅ official
+- [[openITCOCKPIT - openITCOCKPIT-MCP-Server]] — Access openITCOCKPIT monitoring: host and service state, check history, logs, downtimes, acknowledgements, software inventory and pending security updates. · ✅ official
+- [[ample-run - amplerun-mcp]] — Find, quote, rent and stop GPUs on AmpleRun, paid from a USDC or USDT balance on Base. Read-only unless you allow spending; every rental has a hard budget cap. · ✅ official
+- [[micropage-sh - mcp]] — Create, edit and publish micropage.sh static sites and blog posts from markup, upload assets and check deploys; emailing subscribers, deletion and form submissions are op · ✅ official
+- [[log-10x - log10x-mcp]] — Rank log patterns by volume and cost, then compact (Splunk, self-managed Elasticsearch), tier down or offload the excess over each cap. Runs locally; no log data reaches  · ✅ official
+- [[gitayg - appcrane-mcp]] — Self-hosted, MCP-native deployment platform (AppCrane): AI agents deploy apps, manage secrets, read logs, and roll back on your own server. Enterprise SSO (SAML/OIDC/SCIM · ✅ official
+- [[fclairamb - solidping]] — Uptime monitoring over MCP. List and create checks, read incidents and results, manage maintenance windows and status pages. Self-hosted single Go binary, 40 check types, · ✅ official
+- [[ParalonCloud - paralon-mcp]] — Rent GPUs by the minute from an agent (list GPUs with price and VRAM, start a rental over JupyterLab or SSH or with an app such as ComfyUI, stop it), and for GPU provider · ✅ official
+- [[Mopra - exit1.dev.mcp]] — Official MCP server for exit1.dev uptime monitoring: create, update, pause and delete website, API, redirect, ping, TCP, DNS, domain expiry and heartbeat monitors, read u · ✅ official
+- [[oborseth - Porkbun-MCP]] — Official Porkbun server: domain availability and pricing, registration and renewals, DNS records, nameservers, DNSSEC, URL forwarding, DNS restore points, static hosting  · ✅ official
+- [[imprezahost - impreza-mcp]] — Privacy-first, no-KYC offshore hosting an AI agent can run end to end: self-onboard an anonymous account (no e-mail), fund it in Bitcoin/Monero, deploy apps to managed VP · ✅ official
+- [[dotcom-tools - mcp]] — Website and network tests from 30+ locations: page speed with Core Web Vitals and Lighthouse, ping, traceroute, DNS, web, mail and FTP servers, email blacklists and strea · ✅ official
+- [[phuryn - staygreen]] — Uptime and incident monitoring for apps built with coding agents: read status, uptime, response times, incident evidence and SSL/domain expiry; scan an app; set up its we · ✅ official
+- [[VmLia - books-mcp-server]] — Query book information.
+- [[yshngg - pmcp]] — Prometheus integration.
+- [[utapyngo - sentry-mcp-rs]] — Minimal Sentry integration.
+- [[Nebula-Block-Data - nebulablock-mcp-server]] — Access the full NebulaBlock API.
+- [[strowk - mcp-k8s-go]] — Kubernetes cluster operations.

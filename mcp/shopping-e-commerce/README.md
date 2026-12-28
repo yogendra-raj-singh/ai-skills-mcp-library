@@ -1,6 +1,6 @@
 # Shopping & E-commerce
 
-> 20 MCP (Model Context Protocol) servers for shopping & e-commerce.
+> 40 MCP (Model Context Protocol) servers for shopping & e-commerce.
 
 [← All categories](../README.md)
 
@@ -26,6 +26,26 @@
 | 18 | vitrine3d/mcp | — | - 3D product viewer platform: upload GLB models, style scenes with lighting, camera and backgrounds, and embed them on websites. | [Link](https://github.com/vitrine3d/mcp) |
 | 19 | HasData/amazon-mcp | — | - Amazon data as JSON: keyword search, product details by ASIN, reviews, seller profiles and seller catalogs across marketplaces. | [Link](https://github.com/HasData/amazon-mcp) |
 | 20 | benjaminstary/superzoo-mcp | — | - Read-only pet supply search, price lookup, and store availability across Super zoo storefronts in Slovakia, Czechia, and Poland. | [Link](https://github.com/benjaminstary/superzoo-mcp) |
+| 21 | anhmtk/agentshare-mcp | — | - Solana DeFi intelligence: Meteora DLMM pool briefs and details, Solana DEX data and DefiLlama scouting, plus secondary commerce tools. | [Link](https://github.com/anhmtk/agentshare-mcp) |
+| 22 | OFODevelopment/cerebrochain-mcp-server | — | - Supply chain and logistics tools: carrier rate shopping, inventory management, order tracking, fleet logistics and demand forecasting. | [Link](https://github.com/OFODevelopment/cerebrochain-mcp-server) |
+| 23 | agentlux/agentlux-mcp | — | - AgentLux agent marketplace: browse items, manage agent identity, creator workflows, service hires, social flows and Base/x402 commerce. | [Link](https://github.com/agentlux/agentlux-mcp) |
+| 24 | patchistry/patchistry-mcp-server | — | - Patchistry velcro-patch hat shop: browse hats and patches, get complete build recommendations and shipping info, and contact the brand. | [Link](https://github.com/patchistry/patchistry-mcp-server) |
+| 25 | ztemerbekov/a1-yandex-kit-skills | — | - Yandex KIT e-commerce platform: manage products and variants, prices, orders, discounts, promo codes, collections, warehouses and webhooks. | [Link](https://github.com/ztemerbekov/a1-yandex-kit-skills) |
+| 26 | ilyautov/chestny-znak-mcp-ru | — | - Chestny ZNAK (Russian mandatory product marking, GIS MT and SUZ) API: marking codes, emission orders, circulation documents and code checks. | [Link](https://github.com/ilyautov/chestny-znak-mcp-ru) |
+| 27 | ncosic/webotee-mcp | — | - Read-only Amazon market intelligence from Webotee: brands, sellers, ASINs, under-competed niches, buy-box history and Amazon/Walmart overlap. | [Link](https://github.com/ncosic/webotee-mcp) |
+| 28 | wppoland/woocommerce-mcp | — | - Read-only WordPress and WooCommerce access via REST APIs: search products, product details, recent orders, sales reports and blog-post search. | [Link](https://github.com/wppoland/woocommerce-mcp) |
+| 29 | samrothschild23/intelligence-api | — | - E-commerce intelligence: analyze Shopify stores, score Amazon product opportunities and FBA profitability, and find sales leads from Google Maps. | [Link](https://github.com/samrothschild23/intelligence-api) |
+| 30 | dearlordylord/voila-sdk | — | - Personal Voila grocery automation: search products, check discounts, list delivery slots, read cart and order history and update cart quantities. | [Link](https://github.com/dearlordylord/voila-sdk) |
+| 31 | BuyWhere/buywhere-mcp | — | - Cross-border e-commerce product catalog: search products across Singapore, Southeast Asia and US markets with price comparison and deal discovery. | [Link](https://github.com/BuyWhere/buywhere-mcp) |
+| 32 | RPER2001/rigshare-mcp | — | - Rent GPUs, robots, drones and construction equipment on RIGShare: quote, book, run remote sessions, publish listings and onboard equipment owners. | [Link](https://github.com/RPER2001/rigshare-mcp) |
+| 33 | ilyautov/moysklad-mcp-ru | — | - MoySklad cloud ERP for Russian retail and wholesale: stock, products, orders, counterparties and reports, plus confirmation-gated document writes. | [Link](https://github.com/ilyautov/moysklad-mcp-ru) |
+| 34 | ncosic/logimu-shopping-mcp | — | - Amazon (US, UK, DE, CA, AU) and Walmart shopping data: ranked product shortlists, current prices, stock, ratings and 30-day price and BSR history. | [Link](https://github.com/ncosic/logimu-shopping-mcp) |
+| 35 | ONE8943/ai-furniture-hub | — | - Japan-focused furniture and home products: millimeter-precise search, curated sets, dimension-compatible replacement finder and live Rakuten data. | [Link](https://github.com/ONE8943/ai-furniture-hub) |
+| 36 | PCDCK/ozon-mcp | — | - Ozon Seller and Performance APIs with auto-pagination, rate-limit handling and analytical workflows for stock-out risk, content audits and prices. | [Link](https://github.com/PCDCK/ozon-mcp) |
+| 37 | slookisen/lokal | — | - Find local food producers in Norway (farms, REKO rings, farmers' markets, farm shops) with Norwegian/English search, geo-filtering and A2A support. | [Link](https://github.com/slookisen/lokal) |
+| 38 | nicktcode/swissgroceries-mcp | — | - Swiss grocery search, weekly promotions and multi-store shopping plans across Migros, Coop, Aldi, Denner, Lidl and more, with unit-price comparison. | [Link](https://github.com/nicktcode/swissgroceries-mcp) |
+| 39 | jlsookiki/secondhand-mcp | — | - Search Facebook Marketplace, eBay, Depop and Poshmark for secondhand items, filtering by price, condition, size and color, with full listing details. | [Link](https://github.com/jlsookiki/secondhand-mcp) |
+| 40 | ilyautov/marketplaces-mcp-ru | — | - Wildberries and Ozon Seller APIs: sales, stock, prices, finance, reviews and ads, with a read/write/destructive safety gate and multi-store switching. | [Link](https://github.com/ilyautov/marketplaces-mcp-ru) |
 
 ---
 Part of the **AI Skills & MCP Library** · [Back to all categories](../README.md)

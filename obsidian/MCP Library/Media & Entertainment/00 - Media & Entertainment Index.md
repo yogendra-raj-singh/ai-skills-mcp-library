@@ -7,7 +7,7 @@ tags: [index, mcp, media-entertainment]
 # Media & Entertainment — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for media & entertainment. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for media & entertainment. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, media-entertainment]
 - [[Smarter-Poker - smarter-poker-mcp]] — 26 poker math, 100BB 6-Max GTO preflop range, Malmuth-Harville ICM ($EV), Pot-Limit Omaha (PLO) max-bet, live North American cardroom directory, and Official TDA / Robert · ✅ official
 - [[synchronicity-labs - mcp-server]] — Official sync. labs server: lipsync videos to new audio or a typed script, translate and dub videos with matching lips, generate speech, clone voices and manage assets. H · ✅ official
 - [[Rynix01 - mcapitr-minecraft-server-status-mcp]] — Official MCP server for [MCAPI.TR](https://mcapi.tr): query Java, Legacy, and Bedrock (RakNet & NetherNet) Minecraft servers, Minecraft 26.4 connection IDs (`id@host`), J · ✅ official
+- [[getopenscreen - openscreen]] — Free, open-source screen recorder and video editor that agents drive over stdio (the desktop app's own executable started with `mcp`): record the screen, trim, zoom, capt · ✅ official
+- [[edgegap - llm-mcp-server]] — Host multiplayer game servers on Edgegap: validate and register server containers, deploy dedicated servers near players, read logs and metrics, generate matchmaker confi · ✅ official
+- [[zhitongblog - unflick]] — Drive the unflick desktop video player over stdio (`unflick --mcp`): play local files, discs and 30+ streaming-site URLs, search and summarize transcripts with speaker di · ✅ official
+- [[ColinGPT9 - clips-studio]] — Drive the Clips Kitty desktop clipper over stdio: queue a Twitch, Kick or YouTube VOD or a local video, start the queue, follow the job, list the 9:16 clips it picked, re · ✅ official
+- [[ananddtyagi - gif-creator-mcp]] — Create GIFs from videos.
+- [[sonirico - mcp-stockfish]] — Access the Stockfish chess engine.
+- [[afshinator - mcp-server-pexels]] — Search Pexels stock images and videos.
+- [[jiayao - mcp-chess]] — Chess opponent that plays against LLMs.
+- [[tomholford - mcp-tic-tac-toe]] — Play Tic Tac Toe against an AI opponent.
+- [[kkjdaniel - bgg-mcp]] — Board game data via the BoardGameGeek XML API2.
+- [[rishijatia - fantasy-pl-mcp]] — Real-time Fantasy Premier League data and analysis.
+- [[CoderGamester - mcp-unity]] — Unity game engine integration for game development.
+- [[bogdan01m - zapcap-mcp-server]] — Video caption and B-roll generation via the ZapCap API.
+- [[sunriseapps - imagesorcery-mcp]] — Computer vision-based image recognition and editing tools.
+- [[IvanMurzak - Unity-MCP]] — Integration for the Unity Editor and for games built with Unity.
+- [[butterlatte-zhang - unity-ai-bridge]] — Control the Unity Editor from AI coding tools via file-based IPC.
+- [[ddsky - gamebrain-api-clients]] — Search and discover video games on any platform via the GameBrain API.
+- [[pab1ito - chess-mcp]] — Access Chess.com player data, game records and other public information.
+- [[agenticdecks - deckrun-mcp]] — Generate presentation PDFs, narrated videos and MP3 audio from Markdown.
+- [[NAJEMWEHBE - unreal-ai-connection]] — Unreal Engine 5.7 editor automation via a native plugin and local TCP bridge.

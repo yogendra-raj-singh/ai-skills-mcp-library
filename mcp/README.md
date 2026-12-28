@@ -1,6 +1,6 @@
 # 🔌 MCP Library
 
-**24 categories × 20 servers = 480 MCP servers.**
+**24 categories × 40 servers = 960 MCP servers.**
 
 ## Messaging & Chat
 
@@ -75,8 +75,9 @@
 
 ## Smart Home & IoT
 
+- [thingsboard/thingsboard-mcp](https://github.com/thingsboard/thingsboard-mcp) — - Natural language interface to your ThingsBoard IoT platform.
 - [thinq-connect/thinqconnect-mcp](https://github.com/thinq-connect/thinqconnect-mcp) — - Interact with LG ThinQ smart home devices and appliances through ThinQ Connect.
-- [zerostack-rf/zerostack-mcp](https://github.com/zerostack-rf/zerostack-mcp) — - Deterministic root-cause diagnostics for Zigbee2MQTT, Home Assistant ZHA, OpenThread, and IEEE 802.15.4 logs, silicon 
+- [alexar76/aimarket-mcp](https://github.com/alexar76/aimarket-mcp) — - SSRF-hardened web gateway with web fetch, web search and Metis verification, sharing an audited security core with Met
 
 ## Media & Entertainment
 
@@ -126,8 +127,9 @@
 
 ## Communication & Translation
 
-- [translated/lara-mcp](https://github.com/translated/lara-mcp) — - Translate text with the Lara Translate API, including language detection and context-aware translations.
-- [Caravaca-Labs/pagetranslate-mcp](https://github.com/Caravaca-Labs/pagetranslate-mcp) — - Translate local PDF, scanned PDF, DOCX and EPUB files into 70+ languages with PageTranslate and get the same kind of f
+- [alttextai/alttext-mcp](https://github.com/alttextai/alttext-mcp) — - Generate and translate image alt text and manage an AltText.ai image library.
+- [dialgoodian/clawdcall-mcp](https://github.com/dialgoodian/clawdcall-mcp) — - Place consent-based outbound phone calls and retrieve transcripts, summaries and outcomes.
+- [panther-labs/mcp-panther](https://github.com/panther-labs/mcp-panther) — - Use Panther's SIEM platform in natural language to write detections, query logs and manage alerts.
 
 ## Local System & Desktop
 
@@ -136,7 +138,7 @@
 ## Weather & Environment
 
 - [ambeelabs/ambee-mcp](https://github.com/ambeelabs/ambee-mcp) — - Live air quality, pollen and weather data from Ambee.
-- [dynatrace-oss/dynatrace-managed-mcp](https://github.com/dynatrace-oss/dynatrace-managed-mcp) — - Query problems, logs, events, SLOs, security insights and performance metrics from self-hosted Dynatrace Managed envir
 - [Reachpad/reachpad-mcp](https://github.com/Reachpad/reachpad-mcp) — - Persistent cloud dev environments for coding agents: create, run commands, checkpoint and fork, with files, services a
+- [OrestKlymko/penlydoc-mcp](https://github.com/OrestKlymko/penlydoc-mcp) — - EU e-signature (PenlyDoc): send PDFs for signature from templates or files, track who signed, send reminders and downl
 
 [← Back to root](../README.md)

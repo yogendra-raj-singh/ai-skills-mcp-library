@@ -7,7 +7,7 @@ tags: [index, mcp, travel-maps]
 # Travel & Maps — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for travel & maps. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for travel & maps. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, travel-maps]
 - [[SimvitoTeam - simvito-mcp]] — Compare travel eSIM plans by price, data and validity, see the local networks (4G/5G) each plan uses, check whether a phone supports eSIM and get a checkout link on simvi · ✅ official
 - [[LetsFG - LetsFG]] — Search and book flights from hundreds of airlines, plus hotels; nothing is booked until you approve by email. Checks every nearby airport, bag prices and each flight's on · ✅ official
 - [[TheHiddenPandaDev - catastro_gps_mcp]] — Official cadastral parcels in 29 European countries plus the Basque and Navarre foral cadastres: look up by reference, point or postal address and get location, area, lan · ✅ official
+- [[edkearth - mcp]] — EDK-1, a spatial model for the physical world: find places and areas in plain language (visible features from street imagery, permits, 311, crashes, income or flood depth · ✅ official
+- [[eSimfly-Official - esimfly-mcp]] — Official eSIMfly Business API for eSIM resellers: search wholesale data plans for 200+ countries, check balance and usage, diagnose connectivity from live network data, a · ✅ official
+- [[IPGeolocation - ipgeolocation-io-mcp]] — Official IPGeolocation.io MCP server with 17 tools for IP geolocation, company information, ASN and network data, IP security (VPN, proxy, Tor, bot, hosting and spam dete · ✅ official
+- [[openbnb-org - mcp-server-airbnb]] — Search Airbnb and get listing details.
+- [[webcoderz - MCP-Geo]] — Geocoding via Nominatim, ArcGIS and Bing.
+- [[TimLukaHorstmann - mcp-weather]] — Weather forecasts via the AccuWeather API.
+- [[ipfind - ipfind-mcp-server]] — IP address geolocation using the IP Find API.
+- [[isdaniel - mcp_weather_server]] — Get weather information from the Open-Meteo API.
+- [[kukapay - nearby-search-mcp]] — Nearby place search with IP-based location detection.
+- [[SecretiveShell - MCP-timeserver]] — Get the time in any timezone and the current local time.
+- [[jagan-shanmugam - open-streetmap-mcp]] — OpenStreetMap location-based services and geospatial data.
+- [[pab1it0 - tripadvisor-mcp]] — Tripadvisor API access: location data, reviews and photos.
+- [[mahdin75 - gis-mcp]] — Geospatial operations and transformations using GIS libraries.
+- [[rossshannon - Weekly-Weather-mcp]] — Detailed seven-day weather forecasts for anywhere in the world.
+- [[trackmage - trackmage-mcp-server]] — Shipment tracking and logistics management via the TrackMage API.
+- [[srinath1510 - alltrails-mcp-server]] — Search AllTrails hiking trails and get detailed trail information.
+- [[briandconnelly - mcp-server-ipinfo]] — IP address geolocation and network information using the IPinfo API.
+- [[cobanov - teslamate-mcp]] — Query Tesla vehicle data and analytics from your TeslaMate database.
+- [[cqtrinv - trinvmcp]] — Explore French communes and cadastral parcels by name and surface area.
+- [[r-huijts - ns-mcp-server]] — Dutch Railways (NS) travel information, schedules and real-time updates.

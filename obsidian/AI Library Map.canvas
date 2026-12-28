@@ -3,7 +3,7 @@
   {
    "id": "0000000000000001",
    "type": "text",
-   "text": "# 🧠 AI Skills & MCP Library\n\nOne canvas for everything imported:\n\n- **520 agent skills** across 26 categories\n- **480 MCP servers** across 24 categories\n- **30 curated video & motion notes**\n\nDouble-click any card to open its note.",
+   "text": "# 🧠 AI Skills & MCP Library\n\nOne canvas for everything imported:\n\n- **1040 agent skills** across 26 categories\n- **960 MCP servers** across 24 categories\n- **32 curated video & motion notes**\n\nDouble-click any card to open its note.",
    "x": 950,
    "y": -260,
    "width": 800,
@@ -23,7 +23,7 @@
   {
    "id": "0000000000000004",
    "type": "group",
-   "label": "📚 Skill Library — 26 categories × 20 skills",
+   "label": "📚 Skill Library — 26 categories × 40 skills",
    "x": 0,
    "y": 60,
    "width": 1710,
@@ -277,7 +277,7 @@
   {
    "id": "0000000000000021",
    "type": "group",
-   "label": "🔌 MCP Library — 24 categories × 20 servers",
+   "label": "🔌 MCP Library — 24 categories × 40 servers",
    "x": 0,
    "y": 1180,
    "width": 1710,
@@ -816,7 +816,7 @@
    "fromSide": "bottom",
    "toNode": "0000000000000002",
    "toSide": "top",
-   "label": "520 skills"
+   "label": "1040 skills"
   },
   {
    "id": "0000000000000020",
@@ -824,7 +824,7 @@
    "fromSide": "bottom",
    "toNode": "000000000000001f",
    "toSide": "top",
-   "label": "480 MCP servers"
+   "label": "960 MCP servers"
   },
   {
    "id": "000000000000003b",

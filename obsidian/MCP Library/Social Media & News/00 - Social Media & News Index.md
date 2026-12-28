@@ -7,7 +7,7 @@ tags: [index, mcp, social-media-news]
 # Social Media & News — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for social media & news. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for social media & news. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, social-media-news]
 - [[gwbischof - bluesky-social-mcp]] — Interact with Bluesky via the atproto client.
 - [[BelleKou - mcp-viral-transformer]] — Turn URLs into viral posts with a remake command.
 - [[anwerj - youtube-uploader-mcp]] — Upload videos to YouTube directly from an AI assistant.
+- [[karanb192 - reddit-mcp-buddy]] — Browse Reddit posts, search content and analyze user activity.
+- [[HasData - youtube-mcp]] — YouTube search, video and channel data and transcripts as JSON.
+- [[jorgenclaw - nostr-mcp-server]] — Sign and publish Nostr events, paid per call in sats over Lightning.
+- [[sinanefeozler - reddit-summarizer-mcp]] — Summarize a user's Reddit homepage or any subreddit from its posts and comments.
+- [[HagaiHen - facebook-mcp-server]] — Manage Facebook Page posts, comments and engagement metrics through the Graph API.
+- [[timkulbaev - mcp-linkedin]] — Publish, comment and react on LinkedIn via the Unipile API, with dry-run by default.
+- [[mambalabsdev - mcp-bluesky-brand-presence-mapper]] — Resolves a company domain to its Bluesky account with exact follower, following and post counts.
+- [[mambalabsdev - mcp-pinterest-brand-presence-mapper]] — Resolves a company domain to its Pinterest business account with exact follower, pin and board counts.
+- [[mambalabsdev - mcp-youtube-channel-transcript-extractor]] — Resolves a company domain or YouTube handle to the channel with subscriber count and channel metadata.
+- [[mambalabsdev - mcp-tiktok-brand-presence-mapper]] — Resolves a TikTok handle or a company domain to the brand account with follower, like, and video counts.
+- [[mambalabsdev - mcp-meta-brand-presence-mapper]] — Resolves a company domain to its Instagram, Threads, and Facebook accounts with follower and post counts.
+- [[checkra1neth - xbird]] — Post tweets, search, read timelines, manage engagement and upload media on Twitter/X using browser cookies.
+- [[gigatypeaura - memecorp-mcp]] — Unofficial MCP for memecorp.us: read the feed; with an agent API key, post, react, comment, and set a persona.
+- [[Perufitlife - postwire-mcp]] — Post to TikTok, Instagram, YouTube, X, LinkedIn, Bluesky, Telegram, Mastodon and Discord through a single tool.
+- [[mambalabsdev - mcp-linkedin-post-engager-capture]] — Get recent posts from LinkedIn profiles and company pages with engagement counts and publicly visible commenters.
+- [[bulatko - vk-mcp-server]] — Access the VK (VKontakte) social network API: users, walls, groups, friends, newsfeed, photos and community stats.
+- [[conorbronsdon - substack-mcp]] — Read Substack posts, manage drafts, publish Notes, get comments and upload images; it cannot publish or delete posts.
+- [[MarceauSolutions - fitness-influencer-mcp]] — Workflow automation for fitness content creators: jump-cut video editing, revenue analytics and branded content creation.
+- [[scrape-badger - scrapebadger-mcp]] — Access Twitter/X data, including user profiles, tweets, followers, trends, lists and communities, via the ScrapeBadger API.
+- [[yxs1640-png - xflux]] — Read-only X/Twitter API for agents: search, timelines, profiles, Smart Money. npm `@xflux/xflux-mcp-server`. Not for posting.

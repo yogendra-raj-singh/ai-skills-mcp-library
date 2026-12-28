@@ -1,6 +1,6 @@
 # Travel & Maps
 
-> 20 MCP (Model Context Protocol) servers for travel & maps.
+> 40 MCP (Model Context Protocol) servers for travel & maps.
 
 [← All categories](../README.md)
 
@@ -26,6 +26,26 @@
 | 18 | SimvitoTeam/simvito-mcp | ✅ | - Compare travel eSIM plans by price, data and validity, see the local networks (4G/5G) each plan uses, check whether a phone supports eSIM and get a checkout link on simvito.com. | [Link](https://github.com/SimvitoTeam/simvito-mcp) |
 | 19 | LetsFG/LetsFG | ✅ | - Search and book flights from hundreds of airlines, plus hotels; nothing is booked until you approve by email. Checks every nearby airport, bag prices and each flight's on-time record. | [Link](https://github.com/LetsFG/LetsFG) |
 | 20 | TheHiddenPandaDev/catastro_gps_mcp | ✅ | - Official cadastral parcels in 29 European countries plus the Basque and Navarre foral cadastres: look up by reference, point or postal address and get location, area, land use and GeoJSON outline. | [Link](https://github.com/TheHiddenPandaDev/catastro_gps_mcp) |
+| 21 | edkearth/mcp | ✅ | - EDK-1, a spatial model for the physical world: find places and areas in plain language (visible features from street imagery, permits, 311, crashes, income or flood depth), inspect any point, route around hazards, and watch areas for new events. | [Link](https://github.com/edkearth/mcp) |
+| 22 | eSimfly-Official/esimfly-mcp | ✅ | - Official eSIMfly Business API for eSIM resellers: search wholesale data plans for 200+ countries, check balance and usage, diagnose connectivity from live network data, and order or top up eSIMs. Hosted at https://mcp.esimfly.net/mcp (OAuth), or `npx -y @esimfly/mcp`. | [Link](https://github.com/eSimfly-Official/esimfly-mcp) |
+| 23 | IPGeolocation/ipgeolocation-io-mcp | ✅ | - Official IPGeolocation.io MCP server with 17 tools for IP geolocation, company information, ASN and network data, IP security (VPN, proxy, Tor, bot, hosting and spam detection), abuse contacts, time zones, astronomy, currency data and user-agent parsing. Runs over stdio and supports cached paginat | [Link](https://github.com/IPGeolocation/ipgeolocation-io-mcp) |
+| 24 | openbnb-org/mcp-server-airbnb | — | - Search Airbnb and get listing details. | [Link](https://github.com/openbnb-org/mcp-server-airbnb) |
+| 25 | webcoderz/MCP-Geo | — | - Geocoding via Nominatim, ArcGIS and Bing. | [Link](https://github.com/webcoderz/MCP-Geo) |
+| 26 | TimLukaHorstmann/mcp-weather | — | - Weather forecasts via the AccuWeather API. | [Link](https://github.com/TimLukaHorstmann/mcp-weather) |
+| 27 | ipfind/ipfind-mcp-server | — | - IP address geolocation using the IP Find API. | [Link](https://github.com/ipfind/ipfind-mcp-server) |
+| 28 | isdaniel/mcp_weather_server | — | - Get weather information from the Open-Meteo API. | [Link](https://github.com/isdaniel/mcp_weather_server) |
+| 29 | kukapay/nearby-search-mcp | — | - Nearby place search with IP-based location detection. | [Link](https://github.com/kukapay/nearby-search-mcp) |
+| 30 | SecretiveShell/MCP-timeserver | — | - Get the time in any timezone and the current local time. | [Link](https://github.com/SecretiveShell/MCP-timeserver) |
+| 31 | jagan-shanmugam/open-streetmap-mcp | — | - OpenStreetMap location-based services and geospatial data. | [Link](https://github.com/jagan-shanmugam/open-streetmap-mcp) |
+| 32 | pab1it0/tripadvisor-mcp | — | - Tripadvisor API access: location data, reviews and photos. | [Link](https://github.com/pab1it0/tripadvisor-mcp) |
+| 33 | mahdin75/gis-mcp | — | - Geospatial operations and transformations using GIS libraries. | [Link](https://github.com/mahdin75/gis-mcp) |
+| 34 | rossshannon/Weekly-Weather-mcp | — | - Detailed seven-day weather forecasts for anywhere in the world. | [Link](https://github.com/rossshannon/weekly-weather-mcp.git) |
+| 35 | trackmage/trackmage-mcp-server | — | - Shipment tracking and logistics management via the TrackMage API. | [Link](https://github.com/trackmage/trackmage-mcp-server) |
+| 36 | srinath1510/alltrails-mcp-server | — | - Search AllTrails hiking trails and get detailed trail information. | [Link](https://github.com/srinath1510/alltrails-mcp-server) |
+| 37 | briandconnelly/mcp-server-ipinfo | — | - IP address geolocation and network information using the IPinfo API. | [Link](https://github.com/briandconnelly/mcp-server-ipinfo) |
+| 38 | cobanov/teslamate-mcp | — | - Query Tesla vehicle data and analytics from your TeslaMate database. | [Link](https://github.com/cobanov/teslamate-mcp) |
+| 39 | cqtrinv/trinvmcp | — | - Explore French communes and cadastral parcels by name and surface area. | [Link](https://github.com/cqtrinv/trinvmcp) |
+| 40 | r-huijts/ns-mcp-server | — | - Dutch Railways (NS) travel information, schedules and real-time updates. | [Link](https://github.com/r-huijts/ns-mcp-server) |
 
 ---
 Part of the **AI Skills & MCP Library** · [Back to all categories](../README.md)

@@ -7,7 +7,7 @@ tags: [index, mcp, messaging-chat]
 # Messaging & Chat — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for messaging & chat. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for messaging & chat. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, messaging-chat]
 - [[areweai - tsgram-mcp]] — Use Claude with local workspace access from Telegram on your phone: read, write and code on the go.
 - [[A1-x-Tech - mcp-google-chat]] — Google Chat API: list and search spaces, read and send messages, and work with threads and reactions.
 - [[platfone-com - mcp]] — Rent virtual phone numbers worldwide, receive SMS and manage the full activation lifecycle via Platfone.
+- [[overpod - mcp-telegram]] — Telegram via MTProto: read chats, search messages, download media and manage contacts, with QR code login.
+- [[conarti - mattermost-mcp]] — Mattermost API integration: list channels, read and post messages, manage threads and reactions, and monitor topics.
+- [[serenix-com - blueticks-mcp]] — Read WhatsApp chats and messages, and send or schedule messages, from your own WhatsApp number through the Blueticks API.
+- [[leshchenko1979 - fast-mcp-telegram]] — Telegram access with direct API calls, multi-user auth, an HTTP-MTProto bridge, file attachments and voice transcription.
+- [[rchanllc - joltsms-mcp-server]] — Provision dedicated real-SIM US phone numbers, receive and poll inbound SMS, and extract OTP codes for phone verification.
+- [[GeiserX - telegram-archive-mcp]] — Search and browse Telegram chat history stored in Telegram Archive: list chats, retrieve messages and run full-text search.
+- [[carterlasalle - mac_messages_mcp]] — Query, analyze, send and receive iMessage conversations, with phone number validation, attachments, contacts and group chats.
+- [[chaindead - telegram-mcp]] — Telegram API integration: access user data, manage dialogs (chats, channels, groups), retrieve messages and handle read status.
+- [[khan2a - telephony-mcp-server]] — Telephony via Vonage APIs: automate voice calls with speech-to-text call summaries, send and receive SMS, and detect voicemail.
+- [[jagan-shanmugam - mattermost-mcp-host]] — Access Mattermost teams, channels and messages, plus an MCP host running as a Mattermost bot that can use configured MCP servers.
+- [[loglux - whatsapp-mcp-stream]] — WhatsApp integration with a web admin UI (QR login, status, settings), two-way media upload and download, and SQLite persistence.
+- [[joinly-ai - joinly]] — Send bots to browser-based meetings (Zoom, Teams, Google Meet) to gather live transcripts, speak text and post in the meeting chat.
+- [[agenticmail - agenticmail]] — Email and SMS for AI agents via a local mail server: disposable inboxes, sending and receiving email, and fetching verification codes.
+- [[socialgroundco - hellohop-mcp]] — HelloHop WhatsApp API: read chats and groups, send messages when allowed, and run groups and communities from an AI agent. Free sandbox.
+- [[textbee - textbee-mcp]] — Send and read SMS through your own Android phone via textbee, the open-source SMS gateway, including replies, codes and delivery status.
+- [[chigwell - telegram-mcp]] — Telegram API integration: access user data, manage dialogs (chats, channels, groups), retrieve and send messages, and handle read status.
+- [[iprashantraj - mcp-discord-bridge]] — Manage Discord channels, messages, forums, webhooks, members, roles, threads and moderation. Also runs as a standalone bot with slash commands.
+- [[grzgrzgrz3 - pingwa-client]] — Two-way WhatsApp notifications for AI agents: send messages, ask questions with tap-to-answer buttons and check replies, without a Meta account.
+- [[virtualsms-io - mcp-server]] — Receive SMS verification codes on virtual phone numbers for services like WhatsApp, Telegram and Google: find and buy numbers and extract codes.
+- [[liagha - termgram]] — Terminal Telegram client over MTProto: CLI for messages, media and contacts, plus an MCP server that sends notifications when new messages arrive.

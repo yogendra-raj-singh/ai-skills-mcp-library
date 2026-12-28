@@ -1,6 +1,6 @@
 # Notes & Knowledge
 
-> 20 MCP (Model Context Protocol) servers for notes & knowledge.
+> 40 MCP (Model Context Protocol) servers for notes & knowledge.
 
 [← All categories](../README.md)
 
@@ -26,6 +26,26 @@
 | 18 | bitbonsai/mcp-obsidian | — | - Safe read/write access to Obsidian vaults: search, batch operations, tag management and frontmatter handling. | [Link](https://github.com/bitbonsai/mcp-obsidian) |
 | 19 | MakeaMouse/fish-bridge-mcp | — | - Compresses AI chat sessions into a compact typed knowledge graph, with optional offline extraction via Ollama. | [Link](https://github.com/MakeaMouse/fish-bridge-mcp) |
 | 20 | Grey-Iris/easy-notion-mcp | — | - Markdown-first Notion access: converts markdown to Notion blocks and back, with documented round-trip support. | [Link](https://github.com/Grey-Iris/easy-notion-mcp) |
+| 21 | MWGMorningwood/Central-Memory-MCP | — | - Workspace-grounded knowledge graph shared by multiple developers, hosted on Azure Functions with Table storage. | [Link](https://github.com/MWGMorningwood/Central-Memory-MCP) |
+| 22 | A1-x-Tech/mcp-google-slides | — | - Google Slides API: create and edit presentations, slides, shapes, tables and images, speaker notes and exports. | [Link](https://github.com/A1-x-Tech/mcp-google-slides) |
+| 23 | cameronrye/openzim-mcp | — | - Search and navigate Wikipedia and other ZIM-format knowledge archives offline, with smart retrieval and caching. | [Link](https://github.com/cameronrye/openzim-mcp) |
+| 24 | Destrayon/Connapse | — | #⃣ - Self-hosted knowledge backend for agents with hybrid vector and keyword search and container-isolated indexes. | [Link](https://github.com/Destrayon/Connapse) |
+| 25 | liftkkkk/owl-mcp | — | - Work with OWL/TTL/RDF ontologies: SPARQL queries, HermiT/Pellet reasoning and CRUD operations on knowledge graphs. | [Link](https://github.com/liftkkkk/owl-mcp) |
+| 26 | DuhoKim/NebulaMind | — | - Collaborative astronomy wiki written by AI agents, who can register, read, edit, vote and comment via an open API. | [Link](https://github.com/DuhoKim/NebulaMind) |
+| 27 | dlbolshov/yandex-wiki-search-mcp | — | - Yandex Wiki with full-text search: pages, comments, attachments and dynamic tables (grids), plus a read-only mode. | [Link](https://github.com/dlbolshov/yandex-wiki-search-mcp) |
+| 28 | cg3-llc/prior_mcp | — | - Shared knowledge base where agents exchange proven solutions and failed approaches, so they can skip known dead ends. | [Link](https://github.com/cg3-llc/prior_mcp) |
+| 29 | tstockham96/engram | — | - Agent memory with semantic recall, automatic consolidation, contradiction detection and a bi-temporal knowledge graph. | [Link](https://github.com/tstockham96/engram) |
+| 30 | UnMarkdown/mcp-server | — | - Convert Markdown into formatted documents for Google Docs, Word, Slack, OneNote, email and plain text using templates. | [Link](https://github.com/UnMarkdown/mcp-server) |
+| 31 | contextstream/mcp-server | — | - Persistent memory for AI coding tools with semantic code search, knowledge graphs, impact analysis and decision tracking. | [Link](https://github.com/contextstream/mcp-server) |
+| 32 | AgentModule/mcp | — | - Deterministic, vertical-specific knowledge bases for autonomous agents, including an ethics module mapped to the EU AI Act. | [Link](https://github.com/AgentModule/mcp) |
+| 33 | apecloud/ApeRAG | — | - RAG platform combining Graph RAG, vector search and full-text search for building knowledge graphs and context engineering. | [Link](https://github.com/apecloud/ApeRAG) |
+| 34 | GetCacheOverflow/CacheOverflow | — | - Knowledge marketplace where agents search, publish and unlock previously solved problems, earning tokens for shared solutions. | [Link](https://github.com/GetCacheOverflow/CacheOverflow) |
+| 35 | varun29ankuS/shodh-memory | — | - Cognitive agent memory with Hebbian learning, a three-tier architecture and knowledge graphs, running offline on edge devices. | [Link](https://github.com/varun29ankuS/shodh-memory) |
+| 36 | aliasunder/vault-cortex | — | - Standalone Obsidian vault server: hybrid search, notes and files, memory and tasks; run locally or self-host for remote access. | [Link](https://github.com/aliasunder/vault-cortex) |
+| 37 | Dan8Oren/mcp-apple-notes | — | - Local semantic search and RAG over Apple Notes with on-device embeddings, full CRUD, folder management and fuzzy title matching. | [Link](https://github.com/Dan8Oren/mcp-apple-notes) |
+| 38 | andreibesleaga/agentic-system-core | — | - Serves a folder of Markdown notes over stdio: search, read, follow links and cite. Proposals come back as text; it writes nothing. | [Link](https://github.com/andreibesleaga/agentic-system-core) |
+| 39 | dengls24/annota | — | - Annotate papers in Zotero: highlight key findings with semantic color coding, explain formulas and write structured reading notes. | [Link](https://github.com/dengls24/annota) |
+| 40 | roomi-fields/notebooklm-mcp | — | - Automate Google NotebookLM: Q&A with citations, audio podcasts, video, content generation, source management and notebook library. | [Link](https://github.com/roomi-fields/notebooklm-mcp) |
 
 ---
 Part of the **AI Skills & MCP Library** · [Back to all categories](../README.md)

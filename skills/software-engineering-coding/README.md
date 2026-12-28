@@ -1,6 +1,6 @@
 # Software Engineering & Coding
 
-> 20 agent skills in this category. Everything here is an open-source GitHub repo that ships a `SKILL.md` (or plugin) for AI coding agents.
+> 40 agent skills in this category. Everything here is an open-source GitHub repo that ships a `SKILL.md` (or plugin) for AI coding agents.
 
 [← All categories](../README.md)
 
@@ -26,6 +26,26 @@
 | 18 | [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill) | 954 | Describe any machine in one line. Claude builds a photoreal, physics based, interactive simulation of it in one HTML file, plus the film to post it. An open source Claude Code skill. | `npx skills add AirsupHQ/machine-skill` |
 | 19 | [suboss87/FDEOps](https://github.com/suboss87/FDEOps) | 788 | Forward deployed engineering skills for AI coding agents. | `npx skills add suboss87/FDEOps` |
 | 20 | [mhattingpete/claude-skills-marketplace](https://github.com/mhattingpete/claude-skills-marketplace) | 707 | Claude Code Skills for software engineering workflows - Git automation, testing, and code review | `npx skills add mhattingpete/claude-skills-marketplace` |
+| 21 | [gnurio/refactoring-ui-plugin](https://github.com/gnurio/refactoring-ui-plugin) | 467 | 10 applied skills for Claude Code and Cursor that turn the principles of Refactoring UI into structured AI-assisted design reviews \| not affiliated, big fan, get their book here: | `npx skills add gnurio/refactoring-ui-plugin` |
+| 22 | [saroo98/council-skill](https://github.com/saroo98/council-skill) | 5 | Council skill for Codex, Claude Code, and AI coding agents: expert review before coding, architecture decisions, refactors, and debugging. | `npx skills add saroo98/council-skill` |
+| 23 | [omaromar9091/clean-code-skill](https://github.com/omaromar9091/clean-code-skill) | 2 | Clean code review & refactor skill for OpenCode and Claude Code (Arabic + English) | `npx skills add omaromar9091/clean-code-skill` |
+| 24 | [piyu5h/unslop-anything](https://github.com/piyu5h/unslop-anything) | 2 | A language-agnostic skill for Claude Code and Codex that reviews, fixes, refactors and verifies frontend and backend code. | `npx skills add piyu5h/unslop-anything` |
+| 25 | [MarcelRoozekrans/superpowers-extensions](https://github.com/MarcelRoozekrans/superpowers-extensions) | 2 | Extension skills for the superpowers suite: regression testing, pre-push review, refactor analysis, decision tracking, Roslyn code graph integration, and companion ecosystem plugins for Claude Code | `npx skills add MarcelRoozekrans/superpowers-extensions` |
+| 26 | [setmpp/claude-code-skills](https://github.com/setmpp/claude-code-skills) | 1 | Collection of ready-to-use SKILL.md files for Claude Code and Copilot Chat: api-design, code-review, debugging-async, refactor, testing, docs. | `npx skills add setmpp/claude-code-skills` |
+| 27 | [AllThingsSmitty/proven-skills](https://github.com/AllThingsSmitty/proven-skills) | 1 | Stack-agnostic Claude Code skills for everyday dev workflows: debug, test, refactor, review, and more. | `npx skills add AllThingsSmitty/proven-skills` |
+| 28 | [aaron484/code-architecture-auditor](https://github.com/aaron484/code-architecture-auditor) | — | A professional, source-available Claude Code skill that audits, reviews, and safely refactors any codebase. Non-commercial use free under PolyForm Noncommercial; commercial licensing available. | `npx skills add aaron484/code-architecture-auditor` |
+| 29 | [im-amir/claude-code-skills](https://github.com/im-amir/claude-code-skills) | — | Claude Code skills I use for safer, faster production work: PR review, Auth0/RBAC check, safe refactors, Hasura permission review. | `npx skills add im-amir/claude-code-skills` |
+| 30 | [tangchengyu/code-refactor-simplify](https://github.com/tangchengyu/code-refactor-simplify) | — | Claude Code skill: 4-dimensional code refactor & simplify review workflow | `npx skills add tangchengyu/code-refactor-simplify` |
+| 31 | [Jallen64/python-code-review-skill](https://github.com/Jallen64/python-code-review-skill) | — | Claude Code skill for reviewing Python code, planning refactors, and auditing design using proven patterns and principles. | `npx skills add Jallen64/python-code-review-skill` |
+| 32 | [sunhakocht-hub/mark-skills](https://github.com/sunhakocht-hub/mark-skills) | — | Claude Code skills: clean-review-js, refactor-js, debug-gha | `npx skills add sunhakocht-hub/mark-skills` |
+| 33 | [dfayd0/ship-kit-claude-code](https://github.com/dfayd0/ship-kit-claude-code) | — | MCP server + 6 Claude Code skills for PR review, changelog, release-notes, commit-msg, issue-triage, blame-refactor | `npx skills add dfayd0/ship-kit-claude-code` |
+| 34 | [hhgaga/clt-learning-skill](https://github.com/hhgaga/clt-learning-skill) | — | Claude Code skill: apply Cognitive Load Theory to design, review, refactor, and diagnose learning material. | `npx skills add hhgaga/clt-learning-skill` |
+| 35 | [KhaledTaymour/react-layering-skill](https://github.com/KhaledTaymour/react-layering-skill) | — | Claude Code skill: split React code into view / hook / model / gateway layers — refactor, plan, review, and know when not to split. | `npx skills add KhaledTaymour/react-layering-skill` |
+| 36 | [Dessos/dessos-claude](https://github.com/Dessos/dessos-claude) | — | Generic engineering skills for Claude Code — TDD, code review, PRD authoring, refactor planning, architecture exploration, interview-driven design. Distilled from real cross-project use. | `npx skills add Dessos/dessos-claude` |
+| 37 | [armahajan24/salesforce-flow-skill](https://github.com/armahajan24/salesforce-flow-skill) | — | Plug-and-play Claude Code skill for Salesforce Flow: create, refactor, review, and test Flows, backed by a zero-dependency static analyzer. | `npx skills add armahajan24/salesforce-flow-skill` |
+| 38 | [florinolariuip/petrescue-net-sdlc-skills](https://github.com/florinolariuip/petrescue-net-sdlc-skills) | — | Claude Code skills forming an AI-assisted SDLC pipeline: /refactor /get_requirements /architecture /write_code /write_unit_tests /write_integration_tests /review /check_security /fix /publish | `npx skills add florinolariuip/petrescue-net-sdlc-skills` |
+| 39 | [Bidyut-Das/dev-agent-skills](https://github.com/Bidyut-Das/dev-agent-skills) | — | 🧠 Professional AI agent skills for Claude Code, Antigravity & VS Code — fix hallucinations, scope creep, fake bug fixes, review-mode, refactor-safe, stale answers & more. npx ready. | `npx skills add Bidyut-Das/dev-agent-skills` |
+| 40 | [roeimichael/Research-Reviewer](https://github.com/roeimichael/Research-Reviewer) | — | Iterative multi-agent academic peer-review skill for Claude Code: a fresh 'harsh reviewer' agent each round scores your paper /100 and refactors it to 100/100. | `npx skills add roeimichael/Research-Reviewer` |
 
 ---
 Part of the **AI Skills & MCP Library** · [Back to all categories](../README.md)

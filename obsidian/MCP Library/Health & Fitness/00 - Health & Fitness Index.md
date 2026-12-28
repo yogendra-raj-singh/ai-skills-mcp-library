@@ -7,7 +7,7 @@ tags: [index, mcp, health-fitness]
 # Health & Fitness — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for health & fitness. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for health & fitness. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, health-fitness]
 - [[khaoss85 - arvo-mcp]] — Arvo AI workout coach: access training data, workout history, personal records and body progress.
 - [[lumifyai - lumify]] — Sports intelligence: schedules, live scores, odds, betting splits and explainable bet confidence.
 - [[r-huijts - firstcycling-mcp]] — Cycling race data from FirstCycling: start lists, race results, rider information and statistics.
+- [[davidmosiah - whoop-mcp]] — Local-first access to WHOOP recovery, HRV, sleep, strain and performance data, with tokens stored locally.
+- [[willvelida - mcp-afl-server]] — Australian Football League teams, ladder standings, results, tips and power rankings via the Squiggle API.
+- [[RobSpectre - mvf1]] — Control MultiViewer, an app for watching motorsports like Formula 1, World Endurance Championship and IndyCar.
+- [[proscar87 - oura-mcp]] — Raw access to all Oura Ring API v2 collections with full pagination and page counts, without server-side analysis.
+- [[Backspace-me - sportscore-mcp]] — Live scores, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis.
+- [[partymola - withings-mcp]] — Withings Health API with a local SQLite cache and trend analysis for body composition, sleep, activity, workouts and ECG.
+- [[jordanlyall - wc26-mcp]] — FIFA World Cup 2026 data: matches, teams, venues, city guides, fan zones, visa requirements, injuries, odds and standings.
+- [[shkyyy18 - mi_fitness_data_bridge]] — Unofficial Mi Fitness connector: local SQLite storage and JSON/CSV exports of sleep, activity, workouts and other records.
+- [[krmisystems - fantasy-football-manager]] — ESPN fantasy football tools: draft simulations, lineup recommendations and browser actions within configurable user limits.
+- [[seang1121 - sports-betting-mcp]] — Sports betting picks, odds, injuries and line movement for NBA, NHL, NCAAB and MLB, with visual bet slip cards showing edges.
+- [[proplineapi - propline-mcp]] — Live sports betting odds, cross-book +EV and graded prop resolution against box scores for MLB, NBA, NHL, NFL, soccer and UFC.
+- [[rajanshxrma - cadence]] — Local-first health context from WHOOP and Apple Health: sleep, recovery, workouts and personal baselines in a local SQLite store.
+- [[Milofax - xert-mcp]] — XERT cycling analytics: fitness signature (FTP, HIE, PP), training status, workouts, activities with XSS metrics and MPA analysis.
+- [[partymola - fitbit-mcp]] — Fitbit Web API access with a local SQLite cache and trend analysis for heart rate, activity, exercises, sleep, weight, SpO2 and HRV.
+- [[Mason-Levyy - myfitnesspal-mcp]] — Read and write your MyFitnessPal diary: search foods with macros, log meals, weight, water, and exercise, and chart nutrition trends.
+- [[googlarz - suunto-mcp]] — Suunto watch data via the Suunto API: workouts, time-series samples, FIT decoding, GPX export, 24/7 activity, sleep and recovery/HRV.
+- [[t4dhg - mcp-eudamed]] — Read-only search of EU medical device and economic operator records, with source links and an evidence checklist. No API key required.
+- [[iFan6oy - flash-props-mcp]] — Live sports betting player props for NBA, MLB, NFL, NHL, NCAA and soccer, unified from sportsbooks with American odds, pre-game and live.
+- [[livetennisapi - livetennisapi-mcp]] — Real-time ATP, WTA, Challenger and ITF tennis data: live scores, players, fixtures, model win probability and match-winner market prices.
+- [[persistmcp - aim]] — Workout memory: logs sets, weights, estimated 1RM, per-muscle volume and recovery so the next session is planned from your training history.

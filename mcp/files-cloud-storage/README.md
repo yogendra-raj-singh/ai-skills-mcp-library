@@ -1,6 +1,6 @@
 # Files & Cloud Storage
 
-> 20 MCP (Model Context Protocol) servers for files & cloud storage.
+> 40 MCP (Model Context Protocol) servers for files & cloud storage.
 
 [← All categories](../README.md)
 
@@ -26,6 +26,26 @@
 | 18 | modelcontextprotocol/server-filesystem | — | - Direct local file system access. | [Link](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) |
 | 19 | alexbakers/mcp-ipfs | — | - Upload to and manipulate IPFS storage. | [Link](https://github.com/alexbakers/mcp-ipfs) |
 | 20 | mamertofabian/mcp-everything-search | — | - Windows file search using the Everything SDK. | [Link](https://github.com/mamertofabian/mcp-everything-search) |
+| 21 | isaacphi/mcp-gdrive | — | - Read from Google Drive and edit Google Sheets. | [Link](https://github.com/isaacphi/mcp-gdrive) |
+| 22 | exoticknight/mcp-file-merger | — | - Merge files to work within AI chat length limits. | [Link](https://github.com/exoticknight/mcp-file-merger) |
+| 23 | filesystem@quarkiverse/quarkus-mcp-servers | — | - Filesystem access for browsing and editing files. | [Link](https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/filesystem) |
+| 24 | Xuanwo/mcp-server-opendal | — | - Access any storage backend through Apache OpenDAL. | [Link](https://github.com/Xuanwo/mcp-server-opendal) |
+| 25 | FacundoLucci/plsreadme | — | - Share Markdown files and text as readable web links. | [Link](https://github.com/FacundoLucci/plsreadme) |
+| 26 | hmk/box-mcp-server | — | - Box integration for listing, reading and searching files. | [Link](https://github.com/hmk/box-mcp-server) |
+| 27 | qiniu/qiniu-mcp-server | — | - Access Qiniu Cloud products such as Cloud Storage and media processing services. | [Link](https://github.com/qiniu/qiniu-mcp-server) |
+| 28 | shipstatic/mcp | — | - Deploy and manage static sites: upload files, get a URL and connect custom domains. | [Link](https://github.com/shipstatic/mcp) |
+| 29 | LincolnBurrows2017/filesystem-mcp | — | - File system operations: read, write, search, copy and move, with path restrictions. | [Link](https://github.com/LincolnBurrows2017/filesystem-mcp) |
+| 30 | MarceauSolutions/md-to-pdf-mcp | — | - Convert Markdown files to PDF with customizable themes, headers, footers and styling. | [Link](https://github.com/MarceauSolutions/md-to-pdf-mcp) |
+| 31 | willianpinho/large-file-mcp | — | - Large-file handling with chunking, navigation, streaming, regex search and LRU caching. | [Link](https://github.com/willianpinho/large-file-mcp) |
+| 32 | A1-x-Tech/mcp-google-drive | — | - Google Drive API: search, organize, upload, download, export, share and comment on Drive files. | [Link](https://github.com/A1-x-Tech/mcp-google-drive) |
+| 33 | ltspace/dowse | — | - Read-only full-disk search on Windows over file names, document contents and OCR'd screenshot text. | [Link](https://github.com/ltspace/dowse) |
+| 34 | plopino/plopino-mcp | — | - Publish HTML written in chat or local files and folders to a public URL, preserving folder structure. | [Link](https://github.com/plopino/plopino-mcp) |
+| 35 | ofershap/mcp-server-s3 | — | - AWS S3 operations: list buckets, browse objects, upload and download files, and generate presigned URLs. | [Link](https://github.com/ofershap/mcp-server-s3) |
+| 36 | erikhoward/adls-mcp-server | — | / - Azure Data Lake Storage: manage containers and file metadata, and read, write, upload and download files. | [Link](https://github.com/erikhoward/adls-mcp-server) |
+| 37 | 8b-is/smart-tree | — | - Directory visualization with semantic analysis, compressed AI-oriented output formats and file categorization. | [Link](https://github.com/8b-is/smart-tree) |
+| 38 | nitin27may/ms-graph-mcp | — | - Microsoft Graph access to Outlook mail and calendar, Teams, OneDrive, SharePoint, OneNote, Planner and Entra ID. | [Link](https://github.com/nitin27may/ms-graph-mcp) |
+| 39 | mickaelkerjean/filestash | — | - Remote storage access: SFTP, S3, FTP, SMB, NFS, WebDAV, Git, FTPS, Google Cloud, Azure Blob, SharePoint and more. | [Link](https://github.com/mickael-kerjean/filestash/tree/master/server/plugin/plg_handler_mcp) |
+| 40 | dabito/hledit-mcp | — | - Hash-anchored file edits: read files with line anchors, validate anchors against current content and reject stale writes. | [Link](https://github.com/dabito/hledit-mcp) |
 
 ---
 Part of the **AI Skills & MCP Library** · [Back to all categories](../README.md)

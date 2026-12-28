@@ -7,7 +7,7 @@ tags: [index, mcp, education-reference]
 # Education & Reference — 20 MCP Servers
 
 > [!tip] Category index
-> 20 MCP servers for education & reference. Each note has a small context, source link and a config placeholder.
+> 40 MCP servers for education & reference. Each note has a small context, source link and a config placeholder.
 
 [[00 - MCP LIBRARY MASTER INDEX|← MCP Master Index]]
 
@@ -33,3 +33,23 @@ tags: [index, mcp, education-reference]
 - [[OrgMentem - zotio]] — Zotero integration with preview-first, journaled writes: reads via the local Zotero desktop API without a key, writes via the Web API.
 - [[ankitkapur1992-hlido - hlido-mcp]] — Hlido trust scores, claim audits and comparisons for reviewed AI agents: tier verdicts, per-claim pass/fail audits and signed evidence.
 - [[wedo911 - citeguard]] — Check citations against Crossref for retractions, corrections or expressions of concern before they go into a paper, summary or review.
+- [[kimimgo - viznoir]] — Scientific visualization for CFD, FEA and SPH: render, slice, contour, volume-render and animate OpenFOAM, VTK and CGNS data headlessly.
+- [[patsnap - patent-literature-search-mcp]] — Natural-language patent and scientific literature search via Patsnap: semantic and BM25 search, structured filters and record retrieval.
+- [[sf-shenfeng - learn-shell]] — Self-hosted teaching OS for agents: courses, lessons, FSRS flashcards, graded exercises, real-time teaching sessions and teaching memory.
+- [[peopleworks - SignsofAI]] — Explainable AI-writing detection and originality checking in English and Spanish, plus citation checks and hidden-character detection.
+- [[mikenguyen13 - research-methods-mcp]] — Research methods library: recommends causal inference and econometric designs, returns runnable R and Python code, and cites the sources.
+- [[smeet666 - mcp-libraryofcongress]] — Full-text search of the Library of Congress's digitised American newspapers, plus catalogue search by media type and curated collections.
+- [[HasData - google-scholar-mcp]] — Google Scholar search as JSON with author and year filters, cited-by and all-versions lookups, and formatted citations with BibTeX export.
+- [[sh-patterson - legiscan-mcp]] — Legislative data from all 50 US states and Congress via the LegiScan API: search bills, get full text, track votes and look up legislators.
+- [[ictinnovations - ictexam-mcp]] — Read exam papers, classes, subjects, the gradebook and per-question item analysis from ICTExam, an exam authoring and auto-grading platform.
+- [[rnwkr7rscy-lang - fittin-mcp]] — Patent prior art search and startup IP analysis: clone risk scores, defensibility maps, patentable features and competitor patent landscapes.
+- [[nangman-infra - touch-browser]] — Evidence-grounded web research: verify claims on pages with citations, confidence bands and policy reports, and synthesize multi-page sessions.
+- [[Connectry-io - connectrylab-architect-cert-mcp]] — Claude Certified Architect exam prep: scenario-based questions, practice exams, concept handouts, a guided capstone build and spaced repetition.
+- [[TheWhiteWater - tube-bridge]] — Self-hosted YouTube research: video and channel search, transcripts, comments, playlists, timestamped frames and private local semantic corpora.
+- [[jshelley - briefing-mcp]] — Hourly LLM-ranked news briefings (AI, markets, sports, world) as structured JSON and e-ink pages, plus provenance data for every candidate story.
+- [[thevibepreneur - gapbase-mcp]] — Search a database of startup gaps by industry, role or keyword, each with the pain point, solution direction and a blueprint link. Works offline.
+- [[lizhuojunx86 - chinese-history-mcp]] — Query classical Chinese texts from pre-Qin to Wei-Jin (Shiji, Zuozhuan, Analects and more) by event, person, place or virtue, with cited passages.
+- [[yusong652 - yade-mcp]] — YADE discrete element method (DEM) simulation: search API docs, run code via a REPL or background tasks, monitor progress and review task history.
+- [[admin978 - canvas-mcp]] — Local-first Canvas LMS access: courses, assignments, modules, announcements, grades, planner items, upcoming events, to-dos and bulk file download.
+- [[michaelellis003 - paperboy]] — Send research papers to Kindle or Kobo: search arXiv and OpenAlex, find related work, queue papers in Zotero and deliver PDFs via email or Dropbox.
+- [[Battam1111 - omniseek]] — Self-hosted perception server: local bilingual ASR, vision, cross-lingual search, credentialed login-walled sources and a persistent relation graph.
